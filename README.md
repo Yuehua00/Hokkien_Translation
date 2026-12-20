@@ -72,4 +72,4 @@ CUDA_VISIBLE_DEVICES=0,1 python src/run.py --experiment T --model models/Qwen3-1
 
 語料主要來自薛丞宏製作的 iCorpus 漢字臺羅版，採 CC BY 4.0，詳見 [來源說明](data/raw/icorpus_ka1_han3-ji7-master/README.md)。
 
-教育部臺灣台語常用詞辭典的 `kautian.ods` 與 iCorpus-100 的 `test.parquet` 尚未確認再散布授權，因此未收錄這兩份檔案及其衍生資料。兩者只用於早期實驗和防洩漏檢查，不影響上述計分與推論。取得方式見 [實驗與目錄索引](docs/repository_layout.md)。
+教育部臺灣台語常用詞辭典的 `kautian.ods` 與 iCorpus-100 的 `test.parquet` 尚未確認再散布授權，因此未收錄這兩份檔案及其衍生資料。兩者只用於早期實驗和防洩漏檢查，不影響推論與各模型分數。缺少這些檔案時，`--part data` 會略過舊測試集 `splits/test` 的統計。取得方式見 [實驗與目錄索引](docs/repository_layout.md)。
