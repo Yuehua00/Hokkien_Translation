@@ -1,0 +1,4 @@
+﻿pair_id,source_zh,target_nan,source_char_length,review_decision,review_note
+53958,當地的 民眾 痛批 簡直 漠視 人命 。,在地的 民眾 痛批 根本 膜是 人命 。,14,remove,漠視疑似誤寫為膜是
+44697,準備 撂倒 幾隻 害群 大山豬 。,準備 配倒 幾隻 害群 大山豬 。,12,remove,撂倒譯為配倒，疑似錯譯
+29309,算一算 透支 超過 兩萬多元 ，,算算咧 窞用 超過 兩萬外箍 ，,12,uncertain,窞用是否對應透支待確認

@@ -1,0 +1,28 @@
+{
+  "dataset": "independent_v2",
+  "models": [
+    "Qwen3-8B",
+    "Qwen3-14B",
+    "gemma-3-12b-it",
+    "Llama-3.1-8B-Instruct",
+    "Qwen3-4B",
+    "Qwen2.5-7B-Instruct"
+  ],
+  "seed": 42,
+  "sha256": {
+    "test_inputs.jsonl": "a80e37eed61f06a309a6c9df2cb6e523e2f5c406596e1292c071d3413af25b6f",
+    "example_pool.jsonl": "d4fcb041fbe07648560880f0afda7dce2ace39537ee02628f7b0b38858950e38",
+    "run_all.sh": "26fc8a7438f4d72319981b1e3d2fcb044c0ed5f9763469a00b2f80d11b2454f9",
+    "run_test.py": "bdffb19498a22def7c7a0003f1c410342795078b68e4250895e934a2db90e2bf"
+  },
+  "baseline": "T7 copy source_zh offline",
+  "conditions": [
+    "zero",
+    "random4",
+    "bm25-4",
+    "ta4",
+    "random32",
+    "bm25-32",
+    "ta32"
+  ]
+}

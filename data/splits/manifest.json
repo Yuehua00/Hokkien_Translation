@@ -1,0 +1,104 @@
+{
+  "sources": {
+    "example_pool": {
+      "url": "https://github.com/Taiwanese-Corpus/icorpus_ka1_han3-ji7",
+      "license": "CC BY 4.0",
+      "id_column": "pair_id"
+    },
+    "development": {
+      "same_source_as": "example_pool",
+      "id_column": "pair_id"
+    },
+    "test": {
+      "url": "https://huggingface.co/datasets/Bohanlu/iCorpus-100",
+      "id_column": "ID"
+    }
+  },
+  "counts": {
+    "example_pool": 1000,
+    "development": 100,
+    "test": 100
+  },
+  "seeds": {
+    "pool_draft": 42,
+    "pool_initial_review_sample": 43,
+    "pool_replacement_rounds": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "development_rounds": [
+      42,
+      43,
+      44,
+      45
+    ]
+  },
+  "pool_review": {
+    "method": "LLM-assisted review",
+    "reviewed_total": 1289,
+    "keep": 1000,
+    "remove": 167,
+    "uncertain": 122,
+    "replacement_draws": [
+      218,
+      58,
+      9,
+      4
+    ],
+    "unused_candidates": 58410
+  },
+  "rules": {
+    "export_text": "Original corpus text, unchanged",
+    "exact": "Unicode NFC and whitespace removal, evaluated per language",
+    "substring": "Bidirectional Mandarin source substring, checked with and without Unicode punctuation",
+    "fuzzy": "RapidFuzz partial_ratio >= 80, trimmed source key length >= 6 on the candidate side",
+    "inference": "Use development_inputs.jsonl or test_inputs.jsonl. Read references during scoring only."
+  },
+  "overlap": {
+    "example_pool_vs_development": {
+      "source_exact": 0,
+      "target_exact": 0,
+      "source_substring": 0,
+      "source_no_punctuation_substring": 0,
+      "source_fuzzy": 0
+    },
+    "example_pool_vs_test": {
+      "source_exact": 0,
+      "target_exact": 0,
+      "source_substring": 0,
+      "source_no_punctuation_substring": 0,
+      "source_fuzzy": 0
+    },
+    "development_vs_test": {
+      "source_exact": 0,
+      "target_exact": 0,
+      "source_substring": 0,
+      "source_no_punctuation_substring": 0,
+      "source_fuzzy": 0
+    }
+  },
+  "inputs_sha256": {
+    "splits/example_pool_final.csv": "ab78a61c8731842e9fbcfa841153383429ebd92aa7664e31b31fc7627467bf27",
+    "splits/dev_final.csv": "37bce2a9aefe4b107b42199ed1a1ff7aefd13eb074be9d04183410c9d4767867",
+    "raw/icorpus-100/test.parquet": "b4fab3e668955a667c0b878bc5f0517b4c880c6560d525a45aefe106cc75c59e"
+  },
+  "outputs_sha256": {
+    "example_pool.jsonl": "7f15baf90b24691486ef4ea4810facd0a57782117f8a8325f59bca15b8928d42",
+    "development.jsonl": "8bf3e8f0ccfc6c3449f222322cb54db44d4149b95e409bcb5c2074f4d15c7b95",
+    "test.jsonl": "be8e97e147d2097ef6c59ca95445914d3548dc0fc9d621808934ac7e04c75fbe",
+    "development_inputs.jsonl": "e4016320c608c5539545a5f9be1ac10fc216f700803c98f26b93ec01a5dc7caf",
+    "development_references.jsonl": "0d00f7b93723a97d02fdb33315474677f0bdb81a36b9a0fc7577ad70ecadddc4",
+    "test_inputs.jsonl": "ead2302a3a28def552e545d60a0d7f5d22c1f16f3be74320763d04342b6d7bb0",
+    "test_references.jsonl": "3f26ce1a6e44adc52fe16066ca5210a2f06eac774a837b425a7901af962600d1"
+  },
+  "versions": {
+    "python": "3.11.18",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6",
+    "pyarrow": "26.0.1",
+    "rapidfuzz": "3.14.7",
+    "unicode": "14.0.0"
+  }
+}

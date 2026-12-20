@@ -1,0 +1,79 @@
+﻿pair_id,source_zh,target_nan,length_ratio,has_latin,possible_romanization,has_asterisk,has_ids,is_length_outlier,review_priority,review_decision,review_note
+833,發出 以 「 McDonalds wish you Merry Christmas ！ 」為標題 的 信件 ，,發出 以 「 McDonalds 祝你 聖擲 快樂 ！ 」 為標題 的 坯信 ，,0.6511627906976745,True,False,False,False,True,high,remove,Mistranslation: Christmas rendered as 聖擲
+1236,是 ATR 渦輪 螺旋槳 客機 ，,是 ATR 渦輪 phu1-loo2-pheh4-lah4 客機 ，,2.4166666666666665,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+2583,波尚 說 ，,Beauchamp 講 ，,2.75,True,False,False,False,True,high,keep,Proper-name transcription; meaning retained
+2590,波尚 指出 ，,Beauchamp 指出 ，,2.4,True,False,False,False,True,high,keep,Proper-name transcription; meaning retained
+2597,波尚 表示 ，,Beauchamp 表示 ，,2.4,True,False,False,False,True,high,keep,Proper-name transcription; meaning retained
+4492,現場 更進行 布袋戲 汗衫 義賣 ，,現場 閣進行 布袋戲 su1-pu2-lin2-guh4 義賣 ，,2.1538461538461537,True,True,False,False,True,high,uncertain,Unverified romanization of 汗衫
+4606,日本 東京 澀谷 松濤美術館 ，,日本 東京 Shybuya Shoto-bi2-sut8-kuan2 ，,2.6666666666666665,True,True,False,False,True,high,uncertain,Possible misspelling of Shibuya; mixed proper-name transcription
+4613,明天起 在 松濤美術館 展出 。,名仔載起 佇 Shoto-bi2-sut8-kuan2 展出 。,2.333333333333333,True,True,False,False,True,high,uncertain,Unverified proper-name transcription
+4679,這項 畫展 由 松濤美術館 、,遮項 畫展 由 Shoto-bi2-sut8-kuan2 、,2.363636363636364,True,True,False,False,True,high,uncertain,Unverified proper-name transcription
+5405,「閃靈樂團」在 七月份，,「 siam2-ling5-gak4-thuan5 」 佇 七月份 ，,2.727272727272727,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+5416,「閃靈樂團」衝擊 人心 的 演出，,「 siam2-ling5-gak4-thuan5 」 衝擊 人心 的 演出 ，,2.357142857142857,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+7134,日本太陽能環保屋 夏天免繳電費,jit4-pun2 太陽能 環保厝 juah4-thinn1 免繳 電費,2.2142857142857144,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+7295,可能因為天氣太熱，,可能 因為 天氣 siunn1-jiat4 ，,2.111111111111111,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+7304,菜農頂著大太陽，,菜農 拄著 tua7-jit4-thau5 ，,2.5,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+7351,但今年夏天特別熱，,但 今年 juah4-thinn1 特別熱 ，,2.111111111111111,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+7493,已經獲得金正日特赦，,已經 嚇竹 kim1-tsing3-jit4 竹瀉 ，,2.3,True,True,False,False,True,high,remove,Mistranslation: pardon and obtain rendered incorrectly
+8316,桃園縣的龜山國小少棒隊，,龜山國小 少棒隊 ，,0.6666666666666666,False,False,False,False,True,high,remove,Omission: 桃園縣
+8439,機場大廳 放眼望去，,ki1-tiunn5toa7-thiann1 放眼望去 ，,3.0,True,True,False,False,True,high,uncertain,Unverified romanization and syllable boundary
+8989,FAPA 與 福爾摩莎基金會，,FAPA 和 Formosa-ki1-kim1-hue7 ，,2.076923076923077,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+9000,包括 孔傑榮、,包括 Cohen-Jerome 、,2.5,True,False,False,False,True,high,uncertain,Unverified proper-name ordering
+9002,Wisconsin 大學 教授 Waldron（Arthur Waldron），,Wisconsin 大學 教授 教授 Waldron ，,0.6388888888888888,True,False,False,False,True,high,remove,Duplicated word: 教授
+9004,美國國會「四人幫」派爾（Claiborne Pell）等人的 前助理。,美國 國會 「 四人幫 」 Pell 等人的 前助理 。,0.6060606060606061,True,False,False,False,True,high,uncertain,Proper-name shortening; context needed
+9185,被 卡在 大水溝 的 欄杆裡 ，,乞 ＊ ＊ 的 ＊ ，,0.5454545454545454,False,False,True,False,True,high,remove,Missing content: multiple placeholder asterisks
+10115,已經 報導過 Paris、London、New York、,已經 報導過 芭蕾 、 倫敦 、 紐約 、,0.5384615384615384,False,False,False,False,True,high,remove,Mistranslation: Paris rendered as 芭蕾
+10116,St. Paul''s 等 全球 知名的 大都會，,姓保羅 頂 全球 知名的 大都會 ，,0.65,False,False,False,False,True,high,remove,Mistranslation: St. Paul rendered as 姓保羅
+10243,不過 他 也坦言，,不過 伊 ⿳ㄨㄢ⿳⿳ㄋㄚˋ 套直講 ，,2.142857142857143,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+10321,共有 台灣 、 美國 、 日本 、 新加坡 等 ，,總共有 臺灣 ＊ 美國 ＊ 日本 ＊ 新加坡 ，,1.0,False,False,True,False,False,high,uncertain,Asterisks may be list separators; 等 omitted
+10395,你能夠 想像嗎？,你會通 siong2-siong7-boo3 ？,3.142857142857143,True,True,False,False,True,high,uncertain,Unverified romanization of 想像
+10509,學者 也認為，,學者 ⿳ㄨㄢ⿳⿳ㄋㄚˋ認為 ，,2.1666666666666665,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+10755,豬隻 經常在 公路上 閒逛，,豬仔 經常佇 大路頂 lau1-lau1-seh8 ，,2.090909090909091,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+10924,每年 不斷的 增加 。,逐年增加 。,0.625,False,False,False,False,True,high,keep,Reasonable semantic compression
+11202,也有 農民，,⿳ㄨㄢ⿳⿳ㄋㄚˋ有 農民 ，,2.4,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+11406,學生 也 質疑 ，,學生 ⿳ㄨㄢ⿳⿳ㄋㄚˋ 質疑 ，,2.1666666666666665,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+12263,氣溫 也再 下降,氣溫 ⿳ㄨㄢ⿳⿳ㄋㄚˋ閣 下降 ，,2.333333333333333,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+12867,也發生 火警，,⿳ㄨㄢ⿳⿳ㄋㄚˋ發生 火燒 ，,2.1666666666666665,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+13188,"爭取 "" 穿的自由 "" 學生集體脫褲抗議",爭取,0.125,False,False,False,False,True,high,remove,Major translation omission
+13297,小孩 騎迷你機車上路 警方追查 要開罰,囡仔 騎 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ 機車 上路 警方 追查 欲 開罰,1.625,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+13519,因為 吸入 過多 濃煙 嗆傷，,因為 吸入 過濟 濃煙 tshngh4-siong1 ，,2.090909090909091,True,True,False,False,True,high,uncertain,Unverified romanization of 嗆傷
+13743,"偷上千 女內衣褲 嫌犯搬出 "" 三太子 "" 拒捕",偷 上千 女內衫褲 嫌犯 搬出,0.6111111111111112,False,False,False,False,True,high,remove,Major translation omission: 三太子 and 拒捕
+14015,難過得 掉下眼淚！,kan1-khoo2-kah8 輾目屎 ！,2.375,True,True,False,False,True,high,uncertain,Unverified romanization of emotional expression
+14531,謝長廷 表示，,Tsia7-tiong2-ting5 表示 ，,3.5,True,True,False,False,True,high,keep,Proper-name transcription; meaning retained
+14580,個個 都直呼，,⿳⿳ㄍㄜˊ⿳⿳ㄍㄜˊ 攏直喝 ，,2.333333333333333,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+14881,目前 檢察官 似乎 已經 開始，,目前 kiam2-tshat4-koannna2 親像 已經 開始 ，,2.5,True,True,False,False,True,high,uncertain,Possible romanization typo: koannna2
+15028,"斗六高中 畢業典禮 高中生 KUSO "" 邱毅 扯髮案""",斗六高中 畢業典禮 高中生 KUSO,0.6818181818181818,True,False,False,False,True,high,remove,Major translation omission: 邱毅扯髮案
+15045,和 王裕隆 的 複雜關係 有諸多揣測，,佮 王裕隆 的 複雜關係 u7-tsu1-to1-tsue2-tshik4 ，,2.2666666666666666,True,True,False,False,True,high,uncertain,Unverified romanization of 諸多揣測
+15168,也被人 爆料，,⿳ㄨㄢ⿳⿳ㄋㄚˋ被人 曝料 ，,2.1666666666666665,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+16697,八月 都快要 過完了，,八月 攏咧欲 kue3-liau2-loo1 ，,2.333333333333333,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+18002,走一趟 郵局 就像 進入 迷你的 便利超商，,行一逝 郵局 都像 進入 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ的 利便超商 ，,1.588235294117647,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+20525,飄落著 細雨 天氣 冷到 受不了 ，,飄橐著 bang1-bang1-hoo7 天氣 冷到 擋袂牢 ，,2.076923076923077,True,True,False,False,True,high,uncertain,Unverified romanization and lexical choice
+21266,"總統下台 民眾 歡呼 "" 埃及解放 """,總統 落台 民眾 歡呼,0.5714285714285714,False,False,False,False,True,high,remove,Major translation omission: 埃及解放
+27527,綠油油的 稻田 ，,青⿳⿳⿳ㄆㄧㄤ˪⿳⿳⿳ㄆㄧㄤ˪ 的 稻田 ，,2.7142857142857144,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+27854,滿片 山谷 綠意盎然 ，,規鉼 山坑仔 青⿳⿳⿳ㄆㄧㄤ˪⿳⿳⿳ㄆㄧㄤ˪ ，,2.333333333333333,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+35531,迷你豬 體能比賽 模樣 可愛 逗趣,⿳⿳⿳*ㄇㄧˊ⿳⿳⿳*ㄋㄧㆷ豬 體能 比賽 模樣 古錐 滾笑,1.9230769230769231,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+35537,特別 舉辦 迷你豬 體能 競賽 。,專工 舉辦 ⿳⿳⿳*ㄇㄧˊ⿳⿳⿳*ㄋㄧㆷ豬 體能 競賽 。,2.0,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+35543,穿上 不同 顏色 衣服 的 蘭嶼 迷你豬 ，,穿著 無仝 色水 三箍 的 蘭嶼 ⿳⿳⿳*ㄇㄧˊ⿳⿳⿳*ㄋㄧㆷ豬 ，,1.8,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+35546,完全 難不倒 這群 迷你豬 。,完全 考袂倒 這陣 ⿳⿳⿳*ㄇㄧˊ⿳⿳⿳*ㄋㄧㆷ豬 。,2.090909090909091,False,False,True,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+35553,業者 特別 舉辦了 迷你豬 體能 比賽 ，,業者 專工 舉辦了 ⿳⿳⿳*ㄇㄧˊ⿳⿳⿳*ㄋㄧㆷ豬 體能 比賽 ，,1.8,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+35554,讓 可愛的 迷你豬 運動 兼顧 減肥 。,予 古錐的 ⿳⿳⿳*ㄇㄧˊ⿳⿳⿳*ㄋㄧㆷ豬 運動 兼顧 減肥 。,1.8571428571428568,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+39280,曝在 艷陽 底下 惡臭味 四散 ，,曝佇 tua7-jit4-thau5 下跤 漚臭味 四界散 ，,2.1666666666666665,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+39297,連續 幾天 曬在 艷陽 下面 ，,連紲 幾工 曝佇 tua7-jit4-thau5 下跤 ，,2.1818181818181817,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+39488,不過 四月初 兩尊 迷你 神像 ，,毋過 四月初 兩尊 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ 神像 ，,1.8333333333333333,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+39497,廟方 特別 加鎖 固定 兩尊 迷你 神像 ，,廟方 專工 加鎖 固定 兩尊 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ 神像 ，,1.6666666666666667,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+41338,西嶼鄉 這間 迷你 小學 就要 廢校 ，,西嶼鄉 這間 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ 小學 都欲 廢校 ，,1.7142857142857142,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+41344,多年來 一直是 個位數 的 迷你 小學 ，,濟年來 一直是 三五人 的 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ 小學 ，,1.6666666666666667,False,False,True,True,False,high,uncertain,Semantic narrowing: 個位數 to 三五人
+42269,迷你 鋼鐵 智慧 機器人 擂台 大賽,⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ 鋼鐵 智慧 機器人 擂台 大賽,1.7692307692307692,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+42290,兩天 的 迷你 鋼鐵 擂台 競賽 當中 ，,兩工 的 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ 鋼鐵 擂台 競賽 當中 ，,1.7142857142857142,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+44710,看準 幾隻 特別 兇猛 的 山豬 ，,相準 幾隻 特別 bing2-kiang3-kiang3 的 山豬 ，,2.4166666666666665,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+44716,山豬島 兇猛 的 大山豬 總算 被 撂倒 ，,山豬島 bing2-kiang3-kiang3 的 大山豬 總算 被 配倒 ，,2.1333333333333333,True,True,False,False,True,high,uncertain,Uncertain lexical choice for 撂倒
+49887,使得 整個 火勢 兇猛 不可收拾 ，,予得 規个 火勢 bing2-kiang3-kiang3 不可收拾 ，,2.3076923076923075,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+52527,讓 氣象站 人員 忙翻天 。,予 氣象站 人員 bo5-ing5-piak8-piak8 。,2.7,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+53000,這尊 軟身 媽祖 雖然 外表 迷你 ，,這尊 軟身 媽祖 雖然 外表 ⿳⿳*ㄇㄧ⿳⿳⿳*ㄋㄧㆷ ，,1.7692307692307692,False,False,True,True,False,high,uncertain,Special transcription notation; corpus convention requires verification
+53302,弄得 校園 亂七八糟 ，,創甲 校園 ji5-tshang2-tshang2 ，,2.6666666666666665,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+55760,外面的 艷陽 曬著 道路 ，,外面的 tua7-jit4-thau5 覆著 車路 ，,2.3,True,True,False,False,True,high,uncertain,Uncertain lexical choice for 曬著
+55774,炙熱 豔陽 太熱 紅龍果 防曬,炙熱 tua7-jit4-thau5 傷熱 紅龍果 紅暴,2.1818181818181817,True,True,False,False,True,high,remove,Mistranslation: 防曬 rendered as 紅暴
+55776,豔陽 底下 炙熱 紫外線 太強 ，,tua7-jit4-thau5 下跤 炙熱 紫外線 傷強 ，,2.083333333333333,True,True,False,False,True,high,keep,Meaning appears retained; mixed-script or romanized rendering accepted provisionally
+57600,文旦 宵小 蠢動 警方 護柚 專案,文旦 賊仔 ⿳⿳⿳ㆡㄨㄣ˪⿳⿳⿳ㆡㄨㄣ˪動 警方 護柚仔 專案,2.1666666666666665,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+57605,宵小 經常 蠢動 想要 竊取 柚子 。,賊仔 不三時 ⿳⿳⿳ㆡㄨㄣ˪⿳⿳⿳ㆡㄨㄣ˪動 想欲 偷提 柚仔 。,2.076923076923077,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification
+57663,綠油油 稻田 旁邊的 雜草 ，,青⿳⿳⿳ㄆㄧㄤ˪⿳⿳⿳ㄆㄧㄤ˪ 稻田 邊仔的 雜草 ，,2.090909090909091,False,False,False,True,True,high,uncertain,Special transcription notation; corpus convention requires verification

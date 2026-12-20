@@ -1,0 +1,9 @@
+﻿pair_id,source_zh,target_nan,source_normalized,target_normalized,source_no_space,target_no_space,has_latin,possible_romanization,has_asterisk,has_ids,source_char_length,target_char_length,length_ratio,is_length_outlier,needs_review,review_priority,review_decision,review_note,is_valid,is_eligible,source_match_key,exact_source_match,exact_target_match,exact_both_match,exact_pair_match,substring_match,normalized_substring_match
+2772,雖然 ，,雖然 ，,雖然 ，,雖然 ，,雖然，,雖然，,False,False,False,False,3,3,1.0,False,False,none,not_reviewed,,True,True,雖然,False,False,False,False,False,True
+4156,最後 ，,上尾 ，,最後 ，,上尾 ，,最後，,上尾，,False,False,False,False,3,3,1.0,False,False,none,not_reviewed,,True,True,最後,False,False,False,False,False,True
+4200,還說 ：,猶講 ：,還說 ：,猶講 ：,還說：,猶講：,False,False,False,False,3,3,1.0,False,False,none,not_reviewed,,True,True,還說,False,False,False,False,False,True
+4408,沒有 骷髏頭 ，,無 箍蘆頭 ，,沒有 骷髏頭 ，,無 箍蘆頭 ，,沒有骷髏頭，,無箍蘆頭，,False,False,False,False,6,5,0.8333333333333334,False,False,none,not_reviewed,,True,True,沒有骷髏頭,False,False,False,False,False,True
+5404,在 台灣，,佇 臺灣 ，,在 台灣，,佇 臺灣 ，,在台灣，,佇臺灣，,False,False,False,False,4,4,1.0,False,False,none,not_reviewed,,True,True,在台灣,False,False,False,False,False,True
+7133,怎麼辦！,按怎辦 ！,怎麼辦！,按怎辦 ！,怎麼辦！,按怎辦！,False,False,False,False,4,4,1.0,False,False,none,not_reviewed,,True,True,怎麼辦,False,False,False,False,False,True
+7448,找不到人，,揣 無著 人 ，,找不到人，,揣 無著 人 ，,找不到人，,揣無著人，,False,False,False,False,5,5,1.0,False,False,none,not_reviewed,,True,True,找不到人,False,False,False,False,False,True
+8805,是因為，,是 因為 ，,是因為，,是 因為 ，,是因為，,是因為，,False,False,False,False,4,4,1.0,False,False,none,not_reviewed,,True,True,是因為,False,False,False,False,False,True

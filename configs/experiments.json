@@ -1,0 +1,6 @@
+{
+  "test": {"data":"independent_v2/test_inputs.jsonl","arms":{"T0":["none",0],"T1":["random",4],"T2":["bm25",4],"T3":["ta",4],"T4":["random",32],"T5":["bm25",32],"T6":["ta",32]}},
+  "cross_model": {"data":"reconstructed_v3/development_inputs.jsonl","arms":{"G0":["none",0],"G1":["bm25",4],"G2":["ta",4],"G3":["bm25",32],"G4":["ta",32]}},
+  "shots": {"data":"reconstructed_v3/development_inputs.jsonl","arms":{"H1":["bm25",16],"H2":["ta",16],"H3":["bm25",64],"H4":["ta",64]}},
+  "reverse": {"data":"reconstructed_v3/development.jsonl","arms":{"R0":["none",0],"R1":["bm25",4],"R2":["ta",4],"R3":["bm25",32],"R4":["ta",32]}}
+}

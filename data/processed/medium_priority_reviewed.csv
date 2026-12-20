@@ -1,0 +1,101 @@
+﻿pair_id,source_zh,target_nan,length_ratio,has_latin,possible_romanization,has_asterisk,has_ids,is_length_outlier,review_priority,review_decision,review_note
+19603,也曾向 雇主 表示 身體 不適 要去 醫院 ，,⿳⿳ㄨㄢˊ也捌向 雇主 表示 身底 無好四 欲去 醫院 ，,1.375,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+44986,小型 動物 也是 牠 主要的 食物 ，,小型 動物 ⿳⿳ㄨㄢˊ也是 伊 主要的 食物 ，,1.3846153846153846,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+13485,倒數第二 車廂的 引擎 脫落，,尾字 車廂的 ian5-jin2 甪去 ，,1.4166666666666667,True,True,False,False,False,medium,uncertain,倒數第二 versus 尾字; position and romanization require verification
+16447,劉毅 也大動作 召開 記者會，,劉毅 ⿳⿳ㄨㄢˊ也大動作 召開 記者會 ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+43044,試鏡 新秀 個個 使出 渾身解數 。,試鏡 新秀 ⿳⿳ㄍㄜˊ⿳⿳ㄍㄜˊ 使出 通新撇步 。,1.6153846153846154,False,False,False,True,False,medium,uncertain,Rendering of 個個 and 渾身解數 requires verification
+31326,肇事的 殘破 摩托車 斜倒 在一旁 ，,出事的 破糊糊 ⿰オ－ト⿰バイ 敧倒 佇一邊 ，,1.3571428571428572,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+54009,消防人員 使用 超高 梯子 爬上去 ，,消防人員 使用 搜懸 梯 ⿰𧾷百起去 ，,1.0714285714285714,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+28247,台中 一位 老翁 在 二十六日 騎機車 ，,臺中 一位 老公仔 佇 二十六號 騎⿰オ－ト⿰バイ ，,1.4,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+19440,同棟 大樓 住戶 也曾被 竊賊 盜取 。,仝擋 大樓 徛予 ⿳⿳ㄨㄢˊ也捌被 賊仔 偷提 。,1.3571428571428572,False,False,False,True,False,medium,uncertain,住戶 rendered as 徛予; notation and lexical accuracy uncertain
+38593,一台 引擎蓋 全毀 、,一台 ⿰エン⿰ジン蓋 全毀 、,1.5,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+56355,海軍 出面 澄清 這些 機車 ，,海軍 出面 澄清 遮的 ⿰オ－ト⿰バイ ，,1.4545454545454546,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+35373,也有 專業的 灑水 排煙 設備 測試 ，,⿳⿳ㄨㄢˊ也有 專業的 霧水 排煙 設備 測試 ，,1.3571428571428572,False,False,False,True,False,medium,uncertain,灑水 versus 霧水; notation and meaning require verification
+48673,這位 穿著 薄薄 襯衫 拿著 鋤頭 ，,這位 穿著 薄薄 ⿰シャツ 提著 鋤頭 ，,1.1538461538461535,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+32920,也有 教授 檢驗出 這些 爐石 ，,⿳⿳ㄨㄢˊ也有 教授 檢驗出 遮的 爐石 ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+49921,所以 瞭解 為何 自己的 名叫 蓮舫 。,所以 瞭解 為何 家己的 名叫 Renho7 。,1.2857142857142858,True,True,False,False,False,medium,keep,Proper name transliteration
+9605,近來 也有 減少的 情形，,近來 ⿳ㄨㄢ⿳⿳ㄋㄚˋ有 減少的 情形 ，,1.7,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+47119,熱心的 張細雲 本身 也是 里長 ，,熱心的 張細雲 本身 ⿳⿳ㄨㄢˊ也是 里長 ，,1.3846153846153846,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+20349,被人 稱為 痲瘋病 救濟之父 ，,被人 清做 癩⿴疒哥病 救濟之父 ，,1.1666666666666667,False,False,False,True,False,medium,uncertain,Disease notation and 稱為 rendering require verification
+18095,另外 陸軍 方面 也要解釋，,另外 陸軍 方面 ⿳⿳ㄨㄢˊ也欲解釋 ，,1.4545454545454546,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+13480,自強號 引擎脫落 旅客摸黑 步行鐵軌,自強號 ⿰エン⿰ジン 甪去 旅客 摸暗 步還 鐵枝路,1.3333333333333333,False,False,False,True,False,medium,uncertain,Engine notation and 步還 require verification
+30626,如今 「 維基解密 」 挖出 四年前 不能說的 秘密 ，,到今 「 wiki-kai2-bit8 」 挖出 四年前 袂用講的 秘密 ，,1.5,True,True,False,False,False,medium,keep,Mixed-script rendering of WikiLeaks
+17907,一旁 正在 加油的 機車 遭到 波及 燒燬，,一爿 拄佇咧 加油的 ⿰オ－ト⿰バイ 拄著 牽拖 燒燬 ，,1.375,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+50667,悠閒 坐在 便當店 二樓 的 招牌 。,閒新 坐佇 便當店 二樓 的 ⿰かん⿰ばん 。,1.3076923076923077,False,False,False,True,False,medium,uncertain,閒新 and Japanese signboard notation require verification
+49606,也有 卡拉OK 版本 復古 金曲 ，,⿳⿳ㄨㄢˊ也有 Karaoke 版本 復古 金曲 ，,1.6153846153846154,True,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+52354,每天 還是 持續 練習 三十分鐘 。,mue2-kang1 猶是 繼續 練習 三十 分鐘 。,1.6153846153846154,True,True,False,False,False,medium,keep,Numbered romanization for 每天
+9304,機車騎士 趕緊 通報 警察，,騎⿰オ－ト⿰バイ的人 趕緊 通報 警察 ，,1.5454545454545454,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+12281,整台 摩托車 卡在 遊覽車 底下，,規台 ⿰オ－ト⿰バイ 卡佇 遊覽車 下跤,1.2307692307692308,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+14377,也被指控 為了 維護 軍方 面子，,⿳ㄨㄢ⿳⿳ㄋㄚˋ被指控 為著 維護 軍方 面子 ，,1.5384615384615383,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+45573,恐怕 也是 第一次 看到 。,恐驚 ⿳⿳ㄨㄢˊ也是 第一擺 看著 。,1.5,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+17287,也是 掉滿地，,⿳⿳ㄨㄢˊ也是 落滿塗跤 ，,2.0,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+32646,翁倩玉 她 也表示 ，,翁倩玉 伊 ⿳ㄨㄢ⿳⿳ㄋㄚˋ表示 ，,1.875,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+16647,但是 那瑪夏鄉 鄉民 表示，,毋過 Namasia-hiong1 鄉民 表示 ，,1.9090909090909087,True,True,False,False,False,medium,keep,Place name transliteration
+34382,鄰居 表示 他們 也 不清楚 ，,厝邊 表示 𪜶 ⿳ㄨㄢ⿳⿳ㄋㄚˋ 無清楚 ，,1.5454545454545454,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+27386,而且 也增加 漁民 的 收入 ，,而且 ⿳⿳ㄨㄢˊ也增加 漁民 的 收入 ，,1.4545454545454546,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+34089,騎機車 徘徊在 校門外 拉客 ，,騎⿰オ－ト⿰バイ 徘徊佇 校門外 搝人客 ，,1.5,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+41602,餐台 上面 放眼望去 一片 綠油油 ，,餐台 面頂 放眼望去 規鉼 青⿳⿳⿳ㄆㄧㄤ˪⿳⿳⿳ㄆㄧㄤ˪ ，,1.8571428571428568,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+11872,這樣的 現象 在北部 同樣 也發生，,按呢的 現象 佇北部 仝款 ⿳ㄨㄢ⿳⿳ㄋㄚˋ發生 ，,1.5,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+13246,後方 轎車 嚇得 趕緊 變換 車道，,尾後 轎車 kiann1-kah8 趕緊 變換 車道 ，,1.6923076923076923,True,True,False,False,False,medium,keep,Numbered romanization for 嚇得
+37134,再度 失控 撞上 兩名 騎摩托車 的 大學生 ，,載就 失控 挵著 兩名 騎⿰オ－ト⿰バイ 的 大學生 ，,1.2352941176470589,False,False,False,True,False,medium,uncertain,再度 versus 載就; Japanese notation requires verification
+32662,今晚 七點 五十五分 ，,⿰下昏暗 七點 五十五分 ，,1.2222222222222223,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+44560,勞工 資遣 爭議 也是 還沒 平息 ，,勞工 資遣 爭議 ⿳⿳ㄨㄢˊ也是 猶未 煞 ，,1.3076923076923077,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+18016,也延誤到 後來的 發車 進度，,⿳⿳ㄨㄢˊ也延誤著 後來的 發車 進度 ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+56369,民眾 看到 士兵 推著 機車 上去 軍艦 ，,民眾 看著 兵仔 捒著 ⿰オ－ト⿰バイ 起去 軍艦 ，,1.3333333333333333,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+19033,也奠定 自己 在黨內 中生代 的 地位，,⿳⿳ㄨㄢˊ也奠定 家己 佇黨內 中生代 的 地位 ，,1.3333333333333333,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+13299,小朋友 騎 迷你摩托車 上街，,小朋友 騎 迷你⿰オ－ト⿰バイ 上街 ，,1.3333333333333333,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+31318,機車 疑似 車速 過快 ，,⿰オ－ト⿰バイ 疑似 車速 過緊 ，,1.5555555555555556,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+14898,女子 闖入台北捷運軌道 遭撞擊 緊急送醫急救,女子 傱入 臺北捷運 鐵枝仔路 tu2-tsing1-hmh4 緊急 送醫 急救,1.736842105263158,True,True,False,False,False,medium,uncertain,Numbered romanization of collision phrase unclear
+42733,騎著 這輛 機車 準備 返家 。,騎著 這台 ⿰オ－ト⿰バイ 準備 轉去 。,1.4545454545454546,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+9914,是 約談 La new 前捕手 陳昭穎，,是 約談 曹錦輝 la1-new 前步手 陳招湧 ，,1.3333333333333333,True,True,False,False,False,medium,remove,Adds 曹錦輝 absent from source and changes catcher/name
+48880,漁民們 個個 表情 樂開懷 ，,漁民𪜶 ⿳⿳ㄍㄜˊ⿳⿳ㄍㄜˊ 表情 樂開懷 ，,1.7272727272727273,False,False,False,True,False,medium,uncertain,Repeated phonetic notation for 個個 requires verification
+35257,一起到 屏東 瑪家 的 棋鹽山 爬山 ，,做伙到 屏東 瑪家 的 棋鹽山 ⿰𧾷百山 ，,1.1428571428571428,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+26991,陳文成 命案 三十年 音樂會追思,陳文成 命案 三十年 im1-gak4-hue7 追思,1.7692307692307692,True,True,False,False,False,medium,keep,Numbered romanization for 音樂會
+44209,原本 也是 普渡 高峰期 ，,原本 ⿳⿳ㄨㄢˊ也是 普渡 高峰期 ，,1.5,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+4700,H1N1 新型 流感 病毒 疫情 ，,H1N1 新型 流感 病毒 疫情 ，,1.0,True,True,False,False,False,medium,keep,"H1N1 is an acronym, not tone notation"
+6640,小黑蚊 兇悍 研究員 被叮 滿手腫,o1-bui2-a2 操田 研究員 被叮 滿手 指,1.5384615384615383,True,True,False,False,False,medium,remove,滿手腫 rendered as 滿手指; swelling omitted
+16819,也因為 亞洲 錦蛙 繁殖快，,⿳⿳ㄨㄢˊ也因為 亞洲 錦胿 湠種緊 ，,1.4545454545454546,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+880,今天 發表 「 重現 泰雅 ─ 泛泰雅 傳統 服飾 重製 圖錄 」 ，,今仔日 發表 「 重現 Atayal ─ huat4-Atayal 傳統 服裝 重製 圖錄 」 ，,1.608695652173913,True,True,False,False,False,medium,keep,Atayal ethnonym and mixed-script rendering
+27305,林姓 男子 騎著 機車 獨自到 派出所 投案 ，,姓林 查埔 騎著 ⿰オ－ト⿰バイ 獨自到 派出所 投案 ，,1.2941176470588236,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+27375,而且 對 母魚 本身 的 傷害 也較大 。,而且 對 魚母 本身 的 傷害 ⿳⿳ㄨㄢˊ⿳ㄚ˫較大 。,1.5,False,False,False,True,False,medium,uncertain,Notation for 也 and comparative phrase require verification
+43141,但是 面對 台南的 第一高山 也會 擔心 。,毋過 面對 臺南的 第一懸鉎 ⿳⿳ㄨㄢˊ也會 擔心 。,1.3125,False,False,False,True,False,medium,uncertain,第一懸鉎 rendering and notation require verification
+9029,都 必須還要 回診，,攏 必須愛 回⿰這陣 ，,1.125,False,False,False,True,False,medium,remove,"回診 rendered as 回這陣, changing meaning"
+61496,路邊 地上 兩輛 擦撞的 機車 。,路邊 塗跤 兩台 相挨的 ⿰オ－ト⿰バイ 。,1.4166666666666667,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+48977,澎湖 農民 的 收入 也是 增加 不少 。,澎湖 農民 的 收入 ⿳⿳ㄨㄢˊ也是 增加 袂少 。,1.3571428571428572,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+26085,先 撞毀 一輛 機車 ，,先 挵歹 一台 ⿰オ－ト⿰バイ ，,1.625,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+42030,利用 繩索 爬樓梯 把 人 救出來 。,利用 粗索 ⿰𧾷百樓梯 共 人 救出來 。,1.1538461538461535,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+17824,也因此 耽擱了 兩個小時。,⿳⿳ㄨㄢˊ也因此 延延了 兩點鐘 。,1.3636363636363635,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+25123,立刻 向 民眾 借了 機車 在後面 追捕 ，,隨 向 民眾 借了 ⿰オ－ト⿰バイ 佇後面 追掠 ，,1.2666666666666666,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+42701,含有 豐富 纖維的 新鮮 牛蒡 ，,有和 豐富 纖維的 新鮮 ご⿰ぼう ，,1.1666666666666667,False,False,False,True,False,medium,uncertain,Japanese burdock notation and 有和 require verification
+14642,也引起 國際媒體 的 關切，,⿳ㄨㄢ⿳⿳ㄋㄚˋ引起 國際媒體 的 關切 ，,1.6363636363636365,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+49903,原來 蓮舫 的 祖父 謝達淋 ，,原來 Renho7 的 阿公 謝達淋 ，,1.3636363636363635,True,True,False,False,False,medium,keep,Proper name transliteration
+10273,也希望 球隊 延續 今年的 氣勢，,⿳ㄨㄢ⿳⿳ㄋㄚˋ希望 球隊 延續 今年的 氣勢 ，,1.5384615384615383,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+10496,也讓 台灣音樂產業 更蓬勃，,⿳ㄨㄢ⿳⿳ㄋㄚˋ予 臺灣音樂產業 較𪁎趒 ，,1.5833333333333333,False,False,False,True,False,medium,uncertain,蓬勃 rendering and notation require verification
+36117,整片 綠意盎然 的 山坡 之中 ，,規鉼 青⿳⿳⿳ㄆㄧㄤ˪⿳⿳⿳ㄆㄧㄤ˪ 的 山坪 之中 ，,1.9166666666666667,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+12457,公所 甚至 也只給了 七十六 個 攤位，,公所 甚至 ⿳ㄨㄢ⿳⿳ㄋㄚˋ只予 七十六 的 擔仔位 ，,1.4666666666666666,False,False,False,True,False,medium,uncertain,Notation and omission of classifier require verification
+26707,沿路 募款 一路 騎機車 環島 ，,沿路 募款 一路 騎⿰オ－ト⿰バイ 環島 ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+53806,機車 騎士 紛紛 放慢 車速 ；,⿰オ－ト⿰バイ 騎士 紛紛 放慢 車速 ；,1.4545454545454546,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+7224,在炎熱的陽光下外出，,佇 sio1-juah4 的 日頭下 外出 ，,1.8,True,True,False,False,False,medium,keep,Numbered romanization for 炎熱
+42320,他們 擔心 仇家 會 刺破 車輛 輪胎 ，,𪜶 擔心 冤仇人 會 揬破 車輛 ⿰タイヤ ，,1.1428571428571428,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+26714,他們是 高雄應用科技大學 吉他社 的 學生 ，,𪜶是 高雄應用科技大學 ギ⿰タ－社 的 學生 ，,1.0555555555555556,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+60720,工作 結束 騎機車 準備 離開 ，,工課 結束 騎⿰オ－ト⿰バイ 準備 離開 ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+9499,恆春的 年輕人 也 特地 北上，,恆春的 少年人 ⿳ㄨㄢ⿳⿳ㄋㄚˋ 專工 上北 ，,1.5833333333333333,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+29605,當地 民眾 凌晨 聽到 外面 風聲 呼呼作響 ，,在地 民眾 天欲光 聽著 外面 風聲 huh4-huh4-kio3 ，,1.6470588235294117,True,True,False,False,False,medium,keep,Numbered romanization for wind sound
+9512,也 遭到波及，,⿳ㄨㄢ⿳⿳ㄋㄚˋ 牽拖著 ，,2.0,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+49916,因此 蓮舫 和 陳唐山 平時 都有 連絡 。,就按呢 Renho7 佮 陳唐山 平時 攏有 連絡 。,1.3333333333333333,True,True,False,False,False,medium,keep,Proper name transliteration
+17486,撞上 直行的 機車，,挵著 直行的 ⿰オ－ト⿰バイ ，,1.625,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+19317,來過冬 的 黑面琵鷺 數量 也 創新高。,來過冬 的 抐桮 數量 ⿳⿳ㄨㄢˊ也 創新懸 。,1.2,False,False,False,True,False,medium,uncertain,Bird name 抐桮 and notation require verification
+36065,騎著 摩托車 的 男子 ，,騎著 ⿰オ－ト⿰バイ 的 查埔 ，,1.4444444444444444,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+25693,但是 他 竟然 把 中獎 的 獎券 搞丟 。,毋過 伊 竟然 共 中獎 的 獎券 創⿰拍毋見 。,1.2142857142857142,False,False,False,True,False,medium,uncertain,Special transcription notation requires verification; not necessarily mistranslation
+19494,也準備 警示燈 、 鞭炮 、 收音機 ，,⿳⿳ㄨㄢˊ也準備 警示燈 、 炮仔 、 收音機 ，,1.3571428571428572,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+22672,為了 迎接 這批 突然 造訪的 旅客 ，,為著 giann5-tsih4 這批 突然 造訪 的 旅客 ，,1.7142857142857142,True,True,False,False,False,medium,keep,Numbered romanization plausibly renders 迎接
+17667,飯店 外面 牆壁的 磁磚 剝落 掉滿地，,飯店 外面 壁堵的 瓷仔裝 ⿰嘿啦去 落規塗跤 ，,1.2666666666666666,False,False,False,True,False,medium,uncertain,Tile and peeling expressions require verification
+19474,車體 整體 重量 也 輕盈 許多 ，,車體 整體 重量 ⿳⿳ㄨㄢˊ也 輕耍 誠濟 ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,輕耍 and notation require verification
+53265,不過 這位 民眾 整台 的 機車 ，,毋過 這位 民眾 規台 的 ⿰オ－ト⿰バイ ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+26093,肇事 車輛 直接 撞上 他的 摩托車 ，,惹代誌 車輛 直接 挵著 伊的 ⿰オ－ト⿰バイ ，,1.3571428571428572,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+45340,高雄市 實施 機車 停車 收費 ，,高雄市 實施 ⿰オ－ト⿰バイ 停車 收費 ，,1.4166666666666667,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified
+10126,像是 開啟 這項 紀錄片 合作計畫，,⿰啥人是 開風 這項 紀錄片 合作計畫 ，,1.1428571428571428,False,False,False,True,False,medium,remove,像是 rendered as 啥人是; 開啟 also changed to 開風
+9403,也很有 地方的 特色。,⿳ㄨㄢ⿳⿳ㄋㄚˋ真有 地方的 特色 。,1.7777777777777777,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+47135,沒想到 鳥松 地區 也有 一位 男子 。,無想到 鳥松 地區 ⿳⿳ㄨㄢˊ也有 一位 查埔 。,1.3571428571428572,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+33636,健保 也有 給付 。,健保 ⿳⿳ㄨㄢˊ也有 給付 。,1.7142857142857142,False,False,False,True,False,medium,uncertain,Recurring phonetic notation for 也; corpus convention and output compatibility unverified
+45351,一些 宣導 通知 仍然 掛在 機車 上面 ，,一寡 宣導 通知 猶原 掛佇 ⿰オ－ト⿰バイ 面頂 ，,1.3333333333333333,False,False,False,True,False,medium,uncertain,Japanese motorcycle loanword is semantically plausible; corpus notation and output compatibility unverified

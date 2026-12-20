@@ -1,0 +1,102 @@
+{
+  "v2_dev": {
+    "length_counts": [
+      11,
+      44,
+      24,
+      9,
+      4,
+      8
+    ],
+    "mean": 46.54,
+    "median": 38.0,
+    "copy_chrF": 60.81,
+    "mean_ratio": 84.8,
+    "multi": 0,
+    "high": 29
+  },
+  "v2_pool": {
+    "length_counts": [
+      110,
+      440,
+      240,
+      90,
+      40,
+      80
+    ],
+    "mean": 46,
+    "median": 38.0,
+    "copy_chrF": 59.08,
+    "mean_ratio": 83.46,
+    "multi": 0,
+    "high": 214
+  },
+  "dev": {
+    "length_counts": [
+      11,
+      44,
+      24,
+      9,
+      4,
+      8
+    ],
+    "mean": 44.69,
+    "median": 36.5,
+    "copy_chrF": 50.12,
+    "mean_ratio": 77.52,
+    "multi": 8,
+    "high": 4
+  },
+  "pool": {
+    "length_counts": [
+      110,
+      440,
+      240,
+      90,
+      40,
+      80
+    ],
+    "mean": 44.936,
+    "median": 38.0,
+    "copy_chrF": 55.38,
+    "mean_ratio": 80.38,
+    "multi": 82,
+    "high": 32
+  },
+  "rejected": 283,
+  "rebalanced": 180,
+  "replaced": 463,
+  "candidate_exclusions": 181,
+  "max_partial_ratio_zh_nan": {
+    "dev_pool": [
+      60.0,
+      60.0
+    ],
+    "dev_test": [
+      50.0,
+      50.0
+    ],
+    "pool_test": [
+      57.14285659790039,
+      57.14285659790039
+    ]
+  },
+  "normalization": "NFC, no whitespace/punctuation, 台→臺 for leakage; chrF 1-6 beta=2 on compact text.",
+  "method": "LLM review of aligned differences with selective full-context checks. Not expert gold labels.",
+  "selection": "Retain accepted V2 except ratio >=90 in 21-100 chars. Rank reviewed replacements by distance to ratio 66 and unfamiliar edits. No test target fitting.",
+  "limitations": "V2 candidate prefilters remain. Byline groups approximate articles. Sentence count may differ. V2 used test length statistics.",
+  "paragraph": "ID = first pair ID + 100000 * (sentence count - 1). Contiguous same-group sentences only.",
+  "inputs": {
+    "reconstructed\\review.csv": "1330e22959435802572675f780f418839614eaf14a4737652e0dd12d23e6c95c",
+    "reconstructed\\candidates.jsonl": "aedbaa6d7f53dae27b85716743b507af2b89b2081cb765c8fb2b7d60537aecba",
+    "splits\\test.jsonl": "be8e97e147d2097ef6c59ca95445914d3548dc0fc9d621808934ac7e04c75fbe"
+  },
+  "script": "bad89d1584f331af207cb7b3dd31d093503640bd4ecab3411144bf9632cf3704",
+  "sha256": {
+    "development.jsonl": "9b10027f5af8fdc5e6f832d240f87e27921f84caf290d74e6e51752c4816f51f",
+    "development_inputs.jsonl": "67bd52a04169d40a60bbe0599675d147b6ef937069829f85b33834880fcea346",
+    "development_references.jsonl": "2a180eba2941edc2386a7cf14c60665c161a67fb450f1752c80fd9077fecfac9",
+    "example_pool.jsonl": "d4fcb041fbe07648560880f0afda7dce2ace39537ee02628f7b0b38858950e38",
+    "review.csv": "568aaa9b714e4009838a5d13af4fd59cc66ae3f676b292b6b20337c61390476f"
+  }
+}

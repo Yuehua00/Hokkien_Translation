@@ -1,0 +1,85 @@
+{
+  "version": "independent_v2",
+  "previous": {
+    "n": 300,
+    "length_bins": [
+      33,
+      132,
+      72,
+      27,
+      12,
+      24
+    ],
+    "mean_length": 46.423,
+    "median": 37.0,
+    "mean_ratio": 75.416,
+    "ratio_ge90": 2
+  },
+  "reviewed": 27,
+  "replaced": 20,
+  "seed": 20261219,
+  "source": "icorpus original Mandarin + manually revised automatic Han characters, one-based inclusive line numbers. NFC, whitespace removed.",
+  "split": {
+    "n": 300,
+    "length_bins": [
+      33,
+      132,
+      72,
+      27,
+      12,
+      24
+    ],
+    "mean_length": 46.203,
+    "median": 37.0,
+    "mean_ratio": 75.455,
+    "ratio_ge90": 2
+  },
+  "original_test": {
+    "n": 100,
+    "length_bins": [
+      11,
+      44,
+      24,
+      9,
+      4,
+      8
+    ],
+    "mean_length": 46.86,
+    "median": 38.0,
+    "mean_ratio": 68.555,
+    "ratio_ge90": 1
+  },
+  "bins_upper_inclusive": [
+    20,
+    40,
+    60,
+    80,
+    100
+  ],
+  "unit_counts": {
+    "sentence": 201,
+    "adjacent": 14,
+    "ending": 85
+  },
+  "groups": 207,
+  "max_per_group": 3,
+  "raw_lines": 1161,
+  "exclusion": "Old test, splits/reconstructed/reconstructed_v3 dev and pool, historical review IDs. Block used byline groups and any group containing a shared 10-gram. Test numeric IDs are not raw line numbers.",
+  "checks": "No repeated raw IDs or example IDs, no shared 10-grams inside set or with history across either language. Same-side partial_ratio <80. NFC, strip whitespace/punctuation and map tai to traditional.",
+  "max_partial_ratio": {
+    "history_zh": 71.42857360839844,
+    "internal_zh": 66.66666412353516,
+    "history_nan": 71.42857360839844,
+    "internal_nan": 72.7272720336914
+  },
+  "review": "LLM aligned edit review with selective context inspection, no human certification. 27 flagged pairs and substitutes reviewed for meaning. Unflagged reviews inherited from v1. Mixed scripts retained when unambiguous.",
+  "selection": "Target old test length counts x3. Same-bin alternative pairs to reduce extreme overlap; shared character ratio is RapidFuzz ratio. No model output selection. Rebuild uses frozen line ranges and reviewer decisions.",
+  "limitations": "Byline groups approximate articles. Endings may be context dependent. Some adjacent sentences. Shared glyph bias and original transcript errors remain. Cluster by group_id for inference. Cannot rule out pretraining exposure.",
+  "sha256": {
+    "test.jsonl": "2a05dc80c56f394142ec805aaa960b0d37c9641954f6e1b245822587d24f49ec",
+    "test_inputs.jsonl": "a80e37eed61f06a309a6c9df2cb6e523e2f5c406596e1292c071d3413af25b6f",
+    "test_references.jsonl": "112cbc7c8e5c0dbbdd4bb6a584a52aef67633658d39ef06397eb772b666bda07",
+    "replacements.csv": "276e2890f5aabd7c301ae04ff842f8b89bfec4b0c5662ca98bf899e7e94b162f",
+    "review.csv": "e21416795688e3045771a4fad923c8aed5e6d522aefb596fc87d26cc0b3adcc8"
+  }
+}

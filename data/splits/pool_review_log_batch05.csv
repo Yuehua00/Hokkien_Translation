@@ -1,0 +1,354 @@
+﻿pair_id,source_zh,target_nan,source_char_length,pool_review_decision,pool_review_note,review_file,replacement_round
+32809,「 子女奉養父母法 」 棄養 要坐牢,「 囝兒 奉養 爸母法 」 棄養 愛坐監,14,uncertain,囝兒用法待確認,example_pool_reviewed.csv,0
+62410,這個 一家 六口 的 單親家庭 ，,這个 規家 六口 的 單親家庭 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+46463,這些 剝好的 菱角仁 ，,遮的 八好的 菱角仁 ，,9,uncertain,八好的是否為剝好的適切寫法待確認,example_pool_reviewed.csv,0
+37993,高雄 一位 曾先生 因為 長期 喝酒 ，,高雄 這位 曾先生 因為 長期 啉酒 ，,14,uncertain,一位改為這位，指涉略變,example_pool_reviewed.csv,0
+44516,絲毫 沒察覺 真實世界 鬧出 人命 。,半屑 無察覺 真實世界 鬧出 人命 。,14,uncertain,半屑用法待確認,example_pool_reviewed.csv,0
+2189,美國 已經 換過 五個 總統 ，,美國 已經 換過 五个 總統 ，,11,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+38443,就在 拍賣市場 的 一個 攤位 ，,都佇 拍賣市場 的 一个 擔仔位 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+47649,特別 舉辦 重型 帆船 的 體驗營 。,專工 舉辦 重型 帆船 的 體驗營 。,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+62775,天然 又 免費 讓 番茄 更健康 。,天然 閣 免費 免費 予 柑仔蜜 較健康 。,12,remove,重複「免費」,example_pool_reviewed.csv,0
+7709,社會 觀感 極度 負面 ，,社會 觀感 激就 負面 ，,9,remove,極度疑似誤寫為激就,example_pool_reviewed.csv,0
+48555,讓 世界 走向 健康 的 生活 。,予 世界 行向 健康 的 生活 。,11,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+42815,可能是 供奉 的 人 覺得 有拜 無庇佑 ，,可能是 祀 的 人 感覺 有拜 無秘蔭 ，,15,uncertain,秘蔭是否對應庇佑待確認,example_pool_reviewed.csv,0
+53824,家中 靠 媽媽 微薄 薪水 過活 。,厝內 靠 老母 淡薄 薪水 過日 。,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+19511,長期 都是 經濟上 的 弱勢者 ，,長期 攏是 經濟上 的 弱勢者 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+35913,仍然 涉嫌 賭博罪 ，,猶原 涉嫌 跋筊罪 ，,8,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+47529,不景氣 出租 玩具店 家長 省荷包,無景氣 出租 𨑨迌物仔店 家長 省錢包仔,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+15423,而且 負責人 被逮捕 收押，,而且 負責人 被逮捕 收押 ，,11,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+40066,一家 專門 銷售 百貨公司 、 餐廳 禮券 ，,一間 專門 銷售 百貨公司 、 餐廳 禮券 ，,16,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+44113,加入 創意的 甜鹹 新奇 口感 ，,加入 創意的 甜鹹 新奇 喉韻 ，,12,uncertain,喉韻與口感語義可能不完全相同,example_pool_reviewed.csv,0
+3030,已經 在 海內外 引發 猛烈 批評 。,已經 佇 海內外 引發 猛烈 批評 。,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+25656,也有 話要說 。,嘛有 話欲講 。,6,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+54192,業者 被 查到的 銷貨 範圍 ，,業者 被 查著的 銷貨 範圍 ，,11,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+3254,這個 舉動 讓 地方 居民 不滿 ，,這个 舉動 予 地方 居民 不滿 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+33646,在 二日 凌晨 三點 發生 泥火山 噴發 ，,佇 二號 天欲光 三點 發生 塗糜火山 噴發 ，,15,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+10616,劉祐辰 最開心的 就是，,劉祐辰 上歡喜的 就是 ，,10,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+7565,享年 七十三歲 的 文英 ，,享年 七汁三歲 的 文英 ，,10,remove,數字十誤寫為汁,example_pool_reviewed.csv,0
+62360,不只 有 各種 麵食 還有 粥 ，,毋但 有 各種 麵粉路 猶有 糜 ，,11,uncertain,麵粉路是否泛指麵食待確認,example_pool_reviewed.csv,0
+11005,她是 一位 只有 五個月的 女嬰，,伊是 一位 干焦 五個月 的 查某嬰仔 ，,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+27150,被 中國國民黨 在 戒嚴時期 列入 黑名單 ，,被 中國國民黨 佇 戒嚴時期 列入 烏名單 ，,17,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+14217,找出是 實踐大學 服裝系 的 學生，,揣出示 實踐大學 服裝系 的 學生 ，,14,remove,「是」疑似誤寫為示,example_pool_reviewed.csv,0
+54409,畫面 出現 他的 右手 握著 把手 ，,畫面 出現 伊的 正手 握著 車手 ，,13,uncertain,車手是否適合此處把手需上下文,example_pool_reviewed.csv,0
+52915,把 國小 一間 教室 的 玻璃 砸破 ，,共 國小 一間 教室 的 玻璃 㧌破 ，,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+22356,宜蘭 雪山隧道 十五日 深夜 ，,宜蘭 雪山磅空 十五號 深夜 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+21376,濫砍濫伐 兩旁的 山坡地 導致 土石 裸露 ，,濫墾濫罰 兩爿的 山坡地 致使 塗石 囉路 ，,17,remove,砍伐及裸露多處疑似錯字,example_pool_reviewed.csv,0
+63821,原本 就是 不應該 任意 拆除 。,原本 就是 無應該 任意 拆除 。,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+22954,署立 台中醫院 院長 邵國寧 ，,署立 臺中醫院 院長 邵國寧 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+14947,還有 一名 台南監獄 獄警 在場，,猶有 一名 臺南監獄 獄警 在場 ，,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+42818,除了 供奉 的 神明 之外 ，,除了 祀 的 神像 之外 ，,10,uncertain,神像與神明指涉可能不同,example_pool_reviewed.csv,0
+28762,不滿 偷手機 被逮 男子 店家 縱火,不滿 偷手機 被掠 查埔 店頭 放火燒,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+48488,穿著 黑色 衣服 的 年輕 媽媽 ，,穿著 烏色 衫褲 的 年輕 媽媽 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+32400,兩人 傷重不治 ，,兩人 重傷無醫 ，,7,uncertain,重傷無醫是否傳達傷重死亡待確認,example_pool_reviewed.csv,0
+18685,傳真到 八七九二 七一零一 的 電話 號碼，,傳真到 捌七九字 七一空一 的 電話 號碼 ，,17,remove,電話號碼二誤寫為字,example_pool_reviewed.csv,0
+20183,舊城 城隍廟 的 城隍 出巡時 擔任 先鋒官 。,舊城 城隍廟 的 城隍 出巡時 擔任 先鋒官 。,17,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+38448,沒多久 完全 處理好 ，,無偌久 完全 處理好 ，,9,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+42668,慈濟醫院 坦承 確實有 「 無照 護士 」 。,慈濟醫院 坦承 確實有 「 無照 護士 」 。,16,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+27138,每公斤 三元 ，,每公斤 三箍 ，,6,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+29145,實在 好誇張 ，,實在 真譀古 ，,6,uncertain,譀古是否適合此處誇張需語境,example_pool_reviewed.csv,0
+7198,他明天（七月三十日），,伊 明仔載 （ 七月 三汁號 ） ，,11,remove,三十誤寫為三汁,example_pool_reviewed.csv,0
+3156,讓 醫師 看病 白做工 ，,予 醫師 看病 白做工 ，,9,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+23927,復興航空 一架 台北 飛 馬公 班機 落地後 ，,復興航空 一台 臺北 飛 媽宮 班機 落地後 ，,17,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+34639,長長的 隊伍 綿延了 二公里 。,長長的 隊伍 綿延了 兩公里 。,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+17914,還是 無法 撲滅 火勢，,猶是 無法 撲滅 火勢 ，,9,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+49084,美濃 粄條街 人潮 店家 座無虛席,美濃 粿仔條加 人潮 店頭 揣無空位,13,remove,街疑似誤寫為加,example_pool_reviewed.csv,0
+32272,而且把 活動 搬進 高雄 巨蛋 ，,而且共 活動 搬入 高雄 巨蛋 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+21804,這一天 只有 最簡單 的 追思 。,這工 只有 上簡單 的 追思 。,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+61737,不但 已經 打出 很好的 口碑 ，,毋但 已經 拍出 誠好的 口碑 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+6966,竟然 從 二 直接 跳到 五 ，,竟然 對 二 得接 跳到 餓 ，,10,remove,數字五誤寫為餓，直接亦疑似錯字,example_pool_reviewed.csv,0
+44306,就算是 在 中油 大林 煉油廠 裡面 ，,就算是 佇 中油 大林 煉油廠 內面 ，,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+22718,遭受 白色恐怖 的 悽慘 遭遇 ，,遭受 白色恐怖 的 悽慘 遭遇 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+62014,但是 市府 自己的 問題 來了 ，,毋過 市府 家己的 問題 來矣 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+23343,屏東 十二日 晚上的 街上 演了 一場 抓豬 大戰 ，,屏東 十二號 暗時的 街頭 演了 一場 掠豬 大戰 ，,19,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+237,國會 必須 正式 計算 五十州 ，,國會 必須 正式 計算 五十州 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+4341,最少 有 一千兩百 九十五 部 電腦 受到 侵襲 。,上少 有 一千兩百 九十五 部 電腦 受著 侵襲 。,18,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+39096,婦女 服藥過量 女兒 機伶 報警救人,婦女 服藥 過量 查某囝 尖鑽 報警 救人,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+36834,在 漁塭 地上 種植 番茄 。,佇 漁塭 塗跤頂 種 柑仔蜜 。,10,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+50001,今年 做慈善 節省 不少 工作 ，,今年 做慈善 節省 袂少 工作 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+47191,十四日 上午 總算 正式 開放 通車 。,十四號 早起 總算 正式 開放 通車 。,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+46309,校方 強調 學生 申訴 的 過程 保密 。,校方 強調 學生 申訴 的 過程 保密 。,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+697,蔡英文 自己 專程 前來 ，,蔡英文 家己 專程 前來 ，,10,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+19515,推銷 家鄉 柳丁 學子 舉辦嘉年華會,推銷 家鄉 柳丁 學子 舉辦 嘉年華會,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+39542,也是 澎湖的 觀光 旺季 。,嘛是 澎湖的 觀光 大月 。,10,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+9073,舉止 和 言談 都 充分 展現 誠意。,舉止 和 言談 攏 充分 展現 誠意 。,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+44852,於是 想到 利用 蚯蚓 進行 土質 的 改善 ，,就按呢 想著 利用 與滾 進行 土質 的 改善 ，,16,remove,蚯蚓疑似誤寫為與滾,example_pool_reviewed.csv,0
+47437,原本 為了 希望 栽種 的 農產 ，,原本 為著 希望 栽種 的 農產 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+33269,員警 表示 交通 法規 規定 ，,員警 表示 交通 法規 規定 ，,11,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+52849,想要 平埔族 正名 的 原住民 ，,想欲 平埔族 正名 的 原住民 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+3943,最高 欠繳 金額 ，,上懸 欠繳 金額 ，,7,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+21139,還 增建了 觀光 鞋廠 ，,猶舂見了 觀光 鞋仔搶 ，,9,remove,增建及鞋廠多處疑似錯字,example_pool_reviewed.csv,0
+49618,老闆 賣 彩券 十一年 很少 出錯 ，,頭家 賣 彩券 十一年 足少 出錯 ，,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+34704,勞資 雙方 不合 是因為 加班費 問題 ，,勞資 雙方 袂合 是因為 加班費 問題 ，,15,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+7388,傳統客家鹹豬肉的香味，,傳統 客家 鹹 豬肉 的 芳味 ，,11,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+27360,不打 催卵針 的 自然 產卵法 ，,無拍 催卵針 的 自然 產卵法 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+58431,消防隊 隊員 使用 破壞 機具 ，,消防隊 隊員 使用 破壞 機具 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+52919,地上 可以 看到 打爛 的 芭樂 ，,塗跤 會使 看著 拍爛 的 菝仔 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+8544,才能 保證 朝鮮半島 的 安全。,才會 保證 朝鮮半島 的 安全 。,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+23803,台中港務局 鼓勵 未來 進駐 港區 業者 ，,臺中港務局 鼓勵 未來 進駐 港區 業者 ，,16,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+41489,最後 決定 不要 這樣 消極的 度過 ，,上尾 決定 無愛 按呢 消極的 度過 ，,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+28214,警校 老師 也感嘆 ，,警校 老師 嘛感嘆 ，,8,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+5181,更讓 布袋戲 傳習中心 興建 ，,閣予 布袋戲 傳習中心 興建 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+41136,四周 都是 黃澄澄 的 泥水 ，,四箍圍 攏是 黃儑儑 的 塗水 ，,11,uncertain,黃儑儑用字待確認,example_pool_reviewed.csv,0
+51876,海外 訂單 比起 去年 增加 六億 ，,海外 訂單 比起 舊年 增加 六億 ，,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+48965,掛在 瓜棚 的 農作物 ，,掛佇 瓜仔平 的 農作物 ，,9,remove,瓜棚疑似誤寫為瓜仔平,example_pool_reviewed.csv,0
+26801,七十三歲 的 蕭泰然 出生於 高雄 ，,七十三歲 的 蕭泰然 出世佇 高雄 ，,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+59563,當場 感到 非常 噁心 想吐 。,當場 感覺 非常 心慒 欲吐 。,11,uncertain,心慒用字待確認,example_pool_reviewed.csv,0
+45150,放學 之後 背著 書包 回到 宿舍 ，,放學 了後 揹著 冊包 轉到 宿舍 ，,13,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+19865,向 台灣的 朋友 報平安 和 賀新年 。,向 臺灣的 朋友 報平安 佮 賀新年 。,14,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+34374,救護車 送來到 醫院 之後 ，,救護車 送來到 醫院 了後 ，,11,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+47593,背著 紅色 的 郵件 包裹 ，,揹著 紅色 的 郵件 包裹 ，,10,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+56907,心裡 多少 還是 有一點 擔心 ，,心內 濟少 猶是 有一寡仔 擔心 ，,12,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+26637,不只 綠豆 飆漲 ，,毋但 綠豆 飆起 ，,7,keep,初步語意相符，未見明顯錯譯,example_pool_reviewed.csv,0
+53958,當地的 民眾 痛批 簡直 漠視 人命 。,在地的 民眾 痛批 根本 膜是 人命 。,14,remove,漠視疑似誤寫為膜是,example_pool_extra_reviewed.csv,0
+44697,準備 撂倒 幾隻 害群 大山豬 。,準備 配倒 幾隻 害群 大山豬 。,12,remove,撂倒譯為配倒，疑似錯譯,example_pool_extra_reviewed.csv,0
+29309,算一算 透支 超過 兩萬多元 ，,算算咧 窞用 超過 兩萬外箍 ，,12,uncertain,窞用是否對應透支待確認,example_pool_extra_reviewed.csv,0
+13773,現在 加州 舊金山 附近,這馬 加州 舊金山 附近 ，,9,keep,現在對應這馬，地名與方位保留。,example_pool_initial_batch01_reviewed.csv,0
+17669,沒有任何人 傷亡！,無任何人 傷亡 ！,8,keep,無否定傷亡，範圍仍涵蓋任何人。,example_pool_initial_batch01_reviewed.csv,0
+59304,同時 發起的 「 百萬 接力 廢核 行腳 」 ，,同時 發起的 「 百萬 接力 廢核 行跤 」 ，,16,keep,活動名稱保留，行跤表示徒步。,example_pool_initial_batch01_reviewed.csv,0
+60109,讓 婚禮 有 傳統 又 現代的 風貌 。,予 婚禮 有 傳統 閣 現代的 風貌 。,13,keep,予與閣保留使役及兩種風貌並列。,example_pool_initial_batch01_reviewed.csv,0
+17240,台南市 發生 招牌 被吹倒，,臺南市 發生 招牌 被吹倒 ，,11,keep,事件、招牌及被吹倒的資訊完整。,example_pool_initial_batch01_reviewed.csv,0
+26651,不只 冰店 ，,毋但 冰店 ，,5,keep,毋但對應不只，店別保留。,example_pool_initial_batch01_reviewed.csv,0
+34206,扭著 男孩的 耳朵 還不斷 咒罵 。,搝著 查埔囡仔的 耳仔 猶不斷 詈罵 。,13,keep,搝著、查埔囡仔與耳仔對應動作和人物。,example_pool_initial_batch01_reviewed.csv,0
+35193,遇上 李姓 加油員 獻出 溫暖 感動在心 。,遇上 姓李 加油員 獻出 溫暖 感動在心 。,16,keep,姓李保留人物，獻出溫暖及感動的敘述完整。,example_pool_initial_batch01_reviewed.csv,0
+29495,騙徒 為了 取信 被害人 ，,騙徒 為著 憑信 被害人 ，,10,uncertain,憑信是否能表示讓對方信任，單憑此片段難確認。,example_pool_initial_batch01_reviewed.csv,0
+6737,他把 心型 荔枝 裝箱 ，,伊共 心型 荔枝 裝箱 ，,9,keep,伊共對應他把，裝箱對象保留。,example_pool_initial_batch01_reviewed.csv,0
+24568,互相 嗆聲完 無黨議員 立刻 閃人 ，,互相 唱聲援 無黨議員 隨 走閃 ，,14,remove,聲援表示支持，與互相嗆聲的行為不同。,example_pool_initial_batch01_reviewed.csv,0
+29253,店裡的 桌椅 不新 冷氣 也不強 ，,店內的 桌仔椅仔 無新 冷氣 嘛無強 ，,13,keep,店內、桌仔椅仔及嘛無保留兩項描述。,example_pool_initial_batch01_reviewed.csv,0
+27973,硬拗 運將 讓他們 擠 同一輛車 ，,硬拗 運將 號𪜶 瞌 仝一台車 ，,13,uncertain,號𪜶瞌是否能表示讓他們擠進車內，難以確認。,example_pool_initial_batch01_reviewed.csv,0
+19647,現場 發出 兩百個 空的 紅包袋 ，,現場 發出 兩百个 空的 紅包袋 ，,13,keep,數量、空袋及發放地點一致。,example_pool_initial_batch01_reviewed.csv,0
+55970,因為 他 認為 在 火車 上面 工作 ，,因為 伊 認為 佇 火車 面頂 工作 ，,13,keep,伊、佇與面頂保留人物及工作位置。,example_pool_initial_batch01_reviewed.csv,0
+3145,究竟是 前朝政府 的 政策 有效 ，,究竟是 前朝政府 的 政策 有效 ，,13,keep,前朝政府政策是否有效的疑問片段完整。,example_pool_initial_batch01_reviewed.csv,0
+46629,老闆說 希望 多少 幫忙 做 環保 。,頭家講 希望 濟少 幫忙 做 環保 。,13,keep,頭家講、濟少保留說話者與幫忙的程度。,example_pool_initial_batch01_reviewed.csv,0
+31194,白閔傑 不服 提出 上訴 ，,白閔傑 不服 提出 上訴 ，,10,keep,人名、態度及上訴動作完整。,example_pool_initial_batch01_reviewed.csv,0
+12549,經過 調查 才發現，,經過 調查 才發現 ，,8,keep,調查後才發現的先後關係完整。,example_pool_initial_batch01_reviewed.csv,0
+32149,原本 很高興 失而復得 的 嘉義大學 女學生 ，,原本 真歡喜 拍無揣倒轉 的 嘉義大學 女大學生 ，,18,keep,拍無揣倒轉保留失而復得，身分與校名一致。,example_pool_initial_batch01_reviewed.csv,0
+5301,可能是 用來 炊煮 食物 的 伙堂 ，,可能是 用來 煮 食物 的 食飯廳 ，,13,remove,伙堂在原句是烹煮場所，食飯廳指用餐空間。,example_pool_initial_batch01_reviewed.csv,0
+31528,讓 夜歸的 婦女 完全 不敢走過 ，,予 暗轉去的 婦女 完全 毋敢行過 ，,13,keep,暗轉去和毋敢行保留時間與不敢經過。,example_pool_initial_batch01_reviewed.csv,0
+59782,大批 全副武裝 的 警方 ，,大批 全副武裝 的 警方 ，,10,keep,警方、人數與武裝程度完整。,example_pool_initial_batch01_reviewed.csv,0
+45905,高雄 職校 穿長褲 需要 醫生證明,高雄 職校 穿長褲 需要 醫生 證明,13,keep,校方、穿長褲及醫生證明的條件一致。,example_pool_initial_batch01_reviewed.csv,0
+27771,四年來 已經有 被雷擊 三次 紀錄 ，,四年來 已經有 備雷敲 三擺 紀錄 ，,14,remove,備雷敲的備疑似誤字，使被雷擊的被動結構失真。,example_pool_initial_batch01_reviewed.csv,0
+19979,雙面 用到 不能用 才能 回收 ；,雙面 用到 袂用得 才會 回收 ，,12,uncertain,才會回收可能表示事件發生，原句明示可回收的條件。,example_pool_initial_batch01_reviewed.csv,0
+50830,並且 表示 月底 接 黑熊 回家 。,並且 表示 月底 會 接 烏熊 轉去 。,12,keep,烏熊與轉去保留接回的對象和方向。,example_pool_initial_batch01_reviewed.csv,0
+50116,首次 見識到 台灣的 尾牙 文化 ；,頭擺 見識著 臺灣的 尾牙 文化 ；,13,keep,頭擺與見識著對應首次見識，文化名稱保留。,example_pool_initial_batch01_reviewed.csv,0
+26732,一位 即將 生產的 銀行 行員 ，,一位 咧欲 生產的 銀行 行員 ，,12,keep,咧欲表示即將，人物身分與生產事件保留。,example_pool_initial_batch01_reviewed.csv,0
+30724,蘇澳籍 的 漁船 金利鴻 六十六號 ，,蘇澳籍 的 漁船 金利鴻 六十六號 ，,14,keep,漁船籍貫、船名及號碼一致。,example_pool_initial_batch01_reviewed.csv,0
+21486,硬著 頭皮 撐著 ，,硬著 頭皮 注著 ，,7,uncertain,注著在此能否表達勉強撐住，片段不足以確認。,example_pool_initial_batch01_reviewed.csv,0
+38104,不過 十多年來 身為 國家公園 ，,毋過 十外年來 身為 國家公園 ，,13,keep,毋過與十外年保留轉折及期間。,example_pool_initial_batch01_reviewed.csv,0
+18207,屏東縣 佳冬鄉 有一家 薑母鴨店，,屏東縣 佳冬鄉 有一間 薑母鴨店 ，,14,keep,地名、店家類別與一間的數量一致。,example_pool_initial_batch01_reviewed.csv,0
+39675,就是 擔心 五月 、 六月 梅雨 季節 ，,就是 擔心 五月 、 六月 樹梅予 季節 ，,14,remove,樹梅予未表達梅雨季節。,example_pool_initial_batch01_reviewed.csv,0
+53938,為了 防範 活禽 造成 疫情 擴大 ，,為著 防範 活雞鴨 造成 疫情 擴大 ，,13,remove,活雞鴨限縮了活禽的範圍。,example_pool_initial_batch01_reviewed.csv,0
+603,大幅 增加 ，,大幅 增加 ，,5,keep,程度與增加的方向一致。,example_pool_initial_batch01_reviewed.csv,0
+54569,劉先生 只好 留在 現場 急救 ，,劉先生 只好 留佇 現場 急救 ，,12,keep,留佇現場保留地點及急救動作。,example_pool_initial_batch01_reviewed.csv,0
+31095,目前 學校 要先 自行 妥善 保管 ，,目前 學校 愛先 家己 妥善 保管 ，,13,keep,愛先、家己對應義務、順序與自行保管。,example_pool_initial_batch01_reviewed.csv,0
+1657,預料 大約在 感恩節 過了後 ，,預料 大約佇 感恩節 過了後 ，,12,keep,佇保留時間位置，仍為感恩節過後。,example_pool_initial_batch01_reviewed.csv,0
+51720,如今 台南大學 師生 的 新發明 ，,現此時 臺南大學 師生 的 新發明 ，,13,keep,現此時對應如今，學校及發明保留。,example_pool_initial_batch01_reviewed.csv,0
+22983,以及 降低 法定 工時 。,以及 降低 法定 工時 ，,9,keep,並列關係及降低法定工時的內容完整。,example_pool_initial_batch01_reviewed.csv,0
+57261,原本 準備 當天 搭飛機 去 中國 。,原本 準備 當工 坐飛機 去 中國 。,13,keep,當工與坐飛機保留時間、交通方式與目的地。,example_pool_initial_batch01_reviewed.csv,0
+6973,讓他 實在 不敢相信 電錶 是合格的 。,予伊 穡在 毋敢 相信 電錶 是合格的 。,15,uncertain,穡在疑似實在的誤字，無法確認此處字形用法。,example_pool_initial_batch01_reviewed.csv,0
+20531,前 行政院 秘書長 李應元 ，,前 行政院 秘書長 李應元 ，,11,keep,人名、職稱與前任身分一致。,example_pool_initial_batch01_reviewed.csv,0
+10061,「二ＯＯ九 楊凌 國際 合作週、,「 二空空九年 楊凌 國際 合作週 、,13,keep,空空的寫法保留年份，活動名稱一致。,example_pool_initial_batch01_reviewed.csv,0
+21093,因為 家裡窮 ，,因為 厝內散 ，,6,keep,厝內散表達家庭經濟困難。,example_pool_initial_batch01_reviewed.csv,0
+29624,漲潮 來不及逃 釣客 被困 小土堆,水漲 袂得赴旋 釣魚的 被條 小塗堆,13,uncertain,袂得赴旋及被條的用字能否清楚表達來不及逃與受困，難以確認。,example_pool_initial_batch01_reviewed.csv,0
+43462,在 二零零八年 發現的 小行星 ，,佇 二空空八年 發現的 小行星 ，,13,keep,年份、發現及小行星都保留。,example_pool_initial_batch01_reviewed.csv,0
+51999,接著 撞到 看護 和 行動不便 的 人 。,紲落 挵著 看護 佮 行動不便 的 人 。,14,keep,紲落、挵著與佮保留順序、碰撞及兩類人物。,example_pool_initial_batch01_reviewed.csv,0
+51542,雖然 科系 冷門 但是 前景 看好 ，,雖然 科系 冷門 毋過 前景 看好 ，,13,keep,毋過保留讓步對比，學科與前景描述一致。,example_pool_initial_batch01_reviewed.csv,0
+38212,在 高雄 監理所 工作的 清潔婦 林炎珠 ，,佇 高雄 監理所 做穡的 清潔阿桑 林炎珠 ，,16,keep,做穡與清潔阿桑保留工作及職務，地點姓名一致。,example_pool_initial_batch02_reviewed.csv,0
+48149,評價 臭豆腐 算是 「 憋氣 」 美食 ；,評價 臭豆腐 算是 「 禁氣 」 美食 ；,14,uncertain,禁氣能否在這個美食評語中表達憋住呼吸，仍待確認。,example_pool_initial_batch02_reviewed.csv,0
+32462,捨不得 孫子 被 嚴重 燙傷 。,毋甘 孫仔 被 嚴重 燙傷 。,11,keep,毋甘對應捨不得，孫仔及嚴重燙傷均保留。,example_pool_initial_batch02_reviewed.csv,0
+13434,在電視上 看到 棄嬰的 報導，,佇電視頂 看著 去嬰的 報導 ，,12,uncertain,去嬰是否指棄嬰，現有文字不足以確定。,example_pool_initial_batch02_reviewed.csv,0
+48056,盡到 自己的 一份 心意 。,盡到 家己的 一份 心意 。,10,keep,家己對應自己，盡心意的動作保留。,example_pool_initial_batch02_reviewed.csv,0
+60286,出現 這種 手抖 的 症狀 ；,手顫 這款 手顫 的 症頭 ；,10,remove,將出現誤作手顫，重複症狀並漏掉發作資訊。,example_pool_initial_batch02_reviewed.csv,0
+14403,因為 主人 過世，,因為 主人 過身 ，,7,keep,過身對應過世，因果片段及人物一致。,example_pool_initial_batch02_reviewed.csv,0
+11121,這次 當街 槍殺 女友的 吳姓 凶手，,這擺 路中 銃殺 女友的 姓吳 凶手 ，,14,keep,路中和銃殺對應當街槍殺，女友與凶手姓氏一致。,example_pool_initial_batch02_reviewed.csv,0
+6111,研究團隊 還把 這隻 新種魚 ，,研究團隊 要共 這隻 新種魚 ，,12,remove,要共改成將要處置，原文還把是補述動作。,example_pool_initial_batch02_reviewed.csv,0
+28941,每公斤 調漲 一點九元 ，,每公斤 調起 一點九箍 ，,10,keep,單位、漲幅和貨幣一致。,example_pool_initial_batch02_reviewed.csv,0
+44595,心型 、 星星 形狀 變得 更明顯 。,心型 、 星 形狀 變甲 較明顯 。,13,keep,兩種形狀與變得更明顯的描述完整。,example_pool_initial_batch02_reviewed.csv,0
+10546,並非來自 受污染 地區，,並非來自 受污染 地區 ，,10,keep,否定來源及污染地區的指涉完整。,example_pool_initial_batch02_reviewed.csv,0
+61933,事後 高雄市 的 水利局 前往 勘查 ，,事後 高雄市 的 水利局 前往 勘查 ，,14,keep,時間、機關名稱及勘查動作相同。,example_pool_initial_batch02_reviewed.csv,0
+15031,畢業典禮 成為 學校裏 學生們，,畢業典禮 成做 學校內 學生𪜶 ，,13,keep,成做和學校內保留原文片段，學生𪜶保留複數。,example_pool_initial_batch02_reviewed.csv,0
+49134,在場 許多人 許下 心願 ，,在場 誠濟人 下 心願 ，,10,uncertain,人數及心願保留，但下心願的搭配能否表達許願不確定。,example_pool_initial_batch02_reviewed.csv,0
+25267,三人 原本 一起 開心 慶功 吃飯 喝酒 ，,三人 原本 做伙 歡喜 慶功 食飯 啉酒 ，,15,keep,做伙、食飯與啉酒保留三人一起慶功的活動。,example_pool_initial_batch02_reviewed.csv,0
+36504,冬天 要注意 保暖 。,寒天 愛注意 保暖 。,8,keep,寒天對應冬天，愛保留提醒語氣。,example_pool_initial_batch02_reviewed.csv,0
+24774,中部 最大的 紡織 原物料 製造廠 ，,中部 上大的 紡織 原物料 製造廠 ，,14,keep,上大保留最高程度，地區及製造產業相同。,example_pool_initial_batch02_reviewed.csv,0
+23275,夥同 綽號 「 廖添丁 」 的 游姓 少年 ，,夥同 外號 「 廖添丁 」 的 姓游 少年 ，,15,keep,外號與姓游保留綽號及人物身分。,example_pool_initial_batch02_reviewed.csv,0
+38295,每公升 油價 補貼 ，,每公升 油價 補貼 ，,8,keep,每公升、油價及補貼資訊完整。,example_pool_initial_batch02_reviewed.csv,0
+33628,有可能是 眼睛 黃斑部 病變的 症狀 。,有可能是 目睭 黃斑部 病變的 症頭 。,15,keep,目睭及症頭對應眼睛與症狀，病變部位一致。,example_pool_initial_batch02_reviewed.csv,0
+12154,一名 工人 當場 被灼傷 送醫。,一名 工人 當場 被燒著 送醫 。,12,keep,燒著表示遭灼傷，受傷者及送醫情節保留。,example_pool_initial_batch02_reviewed.csv,0
+7379,要吃前下鍋煎熟，,欲食 前 落鼎 煎色 ，,8,remove,煎色表示煎至上色，未保留煎熟的要求。,example_pool_initial_batch02_reviewed.csv,0
+58108,奪得 最後的 總冠軍 頭銜 。,奪得 上尾的 總冠軍 頭銜 。,11,keep,上尾對應最後，奪得總冠軍的結果一致。,example_pool_initial_batch02_reviewed.csv,0
+28262,老翁 記不住 家人 電話 又累又餓 ，,老公仔 記袂牢 厝內人 電話 閣忝閣枵 ，,14,keep,記袂牢保留記不住，閣忝閣枵保留又累又餓。,example_pool_initial_batch02_reviewed.csv,0
+40949,怪手 的 機械 手臂 挖下去 ，,怪手 的 機械 手臂 挖落去 ，,11,keep,怪手及手臂保留，挖落去保留向下動作。,example_pool_initial_batch02_reviewed.csv,0
+58250,後來 這名 九歲 女孩 的 病情 ，,後來 這名 九歲 查某囡仔 的 病情 ，,12,keep,九歲查某囡仔及病情對應原文人物與主題。,example_pool_initial_batch02_reviewed.csv,0
+36213,這隻 造型 獨特的 龍 ，,這隻 造型 獨特的 龍 ，,9,keep,對象及造型描述一致。,example_pool_initial_batch02_reviewed.csv,0
+10504,都為 低迷的 音樂產業 找到 新希望，,攏為 踏窞的 音樂產業 揣著 新希望 ，,15,uncertain,踏窞可能比喻陷入低潮，需確認用於產業時的語義。,example_pool_initial_batch02_reviewed.csv,0
+5639,來 紀念 殉道 二十週年 的 鄭南榕 。,來 紀念 巡斗 二十週年 的 鄭南榕 。,14,remove,把殉道寫成巡斗，紀念的事件失真。,example_pool_initial_batch02_reviewed.csv,0
+18591,高雄縣 林園鄉 養殖業者 表示，,高雄縣 林園鄉 養殖業者 表示 ，,13,keep,地名、產業及發言者一致。,example_pool_initial_batch02_reviewed.csv,0
+60320,十年前 這裡 有 礦石 開採 活動 ，,十年前 這搭 有 礦石 開採 活動 ，,13,keep,這搭對應這裡，時間及採礦活動保留。,example_pool_initial_batch02_reviewed.csv,0
+46978,召集 鄰居 一起 捕捉 巨鱉 。,召集 厝邊 做伙 掠 大隻鱉 。,11,keep,厝邊、做伙、掠及大隻鱉保留人物與捕捉事件。,example_pool_initial_batch02_reviewed.csv,0
+30727,突然 遭到 一艘 貨輪 強力 撞擊 ，,突然 拄著 一隻 貨輪 強力 舂挵 ，,13,keep,拄著和舂挵對應遭遇撞擊，貨輪及力度一致。,example_pool_initial_batch02_reviewed.csv,0
+13271,另外有 士官 吸毒 遭移送 軍事法庭，,另外有 士官 吸毒 遭移送 軍事法庭 ，,15,keep,士官、吸毒及移送軍事法庭的資訊完整。,example_pool_initial_batch02_reviewed.csv,0
+10269,對 球員 來說 無可比擬。,對 球員 來講 無可比並 ，,10,keep,來講及比並保留球員觀點及無法相比的意思。,example_pool_initial_batch02_reviewed.csv,0
+43772,台銀 表示 五十元 硬幣 的 真假 分辨 ，,臺銀 表示 五十箍 銀角仔 的 真假 分辨 ，,15,keep,五十箍與銀角仔對應幣值及硬幣，真假辨識保留。,example_pool_initial_batch02_reviewed.csv,0
+44699,這一趟 牠們 必須 搭上 遊艇 ，,這一逝 𪜶 必須 坐著 遊艇 ，,12,keep,一逝及坐著遊艇保留行程、主體及交通方式。,example_pool_initial_batch02_reviewed.csv,0
+27058,男嬰 父親 說是 餵奶時 不慎 摔落 ，,查埔嬰 老爸 講是 飼奶時 不慎 摔落 ，,14,keep,查埔嬰、老爸與飼奶保留人物及摔落情境。,example_pool_initial_batch02_reviewed.csv,0
+46283,學生 投訴 校方 遭到 老師 提告,學生 投話 校方 拄著 老師 提告,12,remove,投話未清楚表達正式投訴，原句的申訴行為失真。,example_pool_initial_batch02_reviewed.csv,0
+3468,給 待業的 民眾 免費 享用 ，,予 待業的 民眾 免費 享用 ，,11,keep,予對應給，待業民眾及免費享用保留。,example_pool_initial_batch02_reviewed.csv,0
+58224,薪資 相差 將近 二萬多元 ，,薪水 相差 倚欲 兩萬外箍 ，,11,keep,倚欲、兩萬外箍對應原文約數及薪資差距。,example_pool_initial_batch02_reviewed.csv,0
+18978,兩名 大學生 還是 被 警方 函送 法院。,兩名 大學生 猶是 被 警方 函送 法院 ，,15,keep,猶是保留仍然，人物、數量及函送對象一致。,example_pool_initial_batch02_reviewed.csv,0
+61025,國際 大導演 李安 說到 電影 ，,國際 大導演 李安 講著 電影 ，,12,keep,講著表示說到，人物及談論主題保留。,example_pool_initial_batch02_reviewed.csv,0
+58389,去年 七月 高雄的 文武聖殿 ，,舊年 七月 高雄的 文武聖殿 ，,12,keep,舊年對應去年，月份及廟名一致。,example_pool_initial_batch02_reviewed.csv,0
+17128,認為 太極門 不是 補習班，,認為 太極門 毋是 補習班 ，,11,keep,毋是保留否定，團體及補習班的指涉一致。,example_pool_initial_batch02_reviewed.csv,0
+35916,警方 也不想 多過問 家務事 。,警方 嘛無想 加過問 家內事 。,12,keep,嘛無想與家內事保留警方態度與事件性質。,example_pool_initial_batch02_reviewed.csv,0
+50261,結束 一整天 的 拍照 攝影 之後 ，,結束 規工 的 翕相 攝影 了後 ，,13,keep,規工、翕相與了後保留整天拍攝後的時間關係。,example_pool_initial_batch02_reviewed.csv,0
+58675,原本的 台中 何厝公園 綠樹 蔭翳 ，,原本的 臺中 何厝公園 綠羞 遮蔭 ，,14,remove,綠羞未保留綠樹，遮蔭來源遺漏。,example_pool_initial_batch02_reviewed.csv,0
+32017,辛小姐 曾經 幾次向 統聯客運公司 反應 ，,辛小姐 捌 幾擺向 統聯客運公司 反應 ，,17,keep,捌、幾擺保留曾經多次，對象與反映行為一致。,example_pool_initial_batch02_reviewed.csv,0
+10477,民眾 懸掛 抗議布條，,民眾 吊掛 抗議報條 ，,9,uncertain,報條是否指抗議用布條，材質用字存疑。,example_pool_initial_batch03_reviewed.csv,0
+120,獲得 很多 教授 及 學生 響應 。,獲得 誠濟 教授 佮 學生 響應 。,12,keep,誠濟與佮保留回應人數及兩種身分。,example_pool_initial_batch03_reviewed.csv,0
+56418,根據 消防局 今年的 紀錄 ，,根據 消防局 今年的 紀錄 ，,11,keep,消防局、今年與紀錄均保留。,example_pool_initial_batch03_reviewed.csv,0
+22930,掛旗 反國光 一百多間 醫院參與,掛旗 反 國光 一百外間 醫院 參與,13,keep,國光及醫院參與資訊保留，一百外間對應一百多間。,example_pool_initial_batch03_reviewed.csv,0
+54059,不過 學習 電腦 課程 以後 ，,毋過 學習 電腦 課程 了後 ，,11,keep,毋過和了後保留轉折與時間。,example_pool_initial_batch03_reviewed.csv,0
+40672,還是 蚵仔湯 全部 只要 三十元 。,猶是 蚵仔湯 全部 只要 三十箍 。,13,keep,猶是及三十箍保留語氣與價格。,example_pool_initial_batch03_reviewed.csv,0
+7850,此次 針對 北韓 活動 ，,這改 針對 北韓 活動 ，,9,keep,這改表示此次，北韓及活動保留。,example_pool_initial_batch03_reviewed.csv,0
+984,謝國樑 、 曲來足 與 覃正祥 三人 輪番上陣 ，,謝國樑 、 曲來足 和 耽正常 三人 輪流上陣 ，,18,remove,第三位人名由覃正祥改成耽正常。,example_pool_initial_batch03_reviewed.csv,0
+57696,這次 包括 附近 四個 村落 ，,這擺 包括 附近 四个 庄頭 ，,11,keep,這擺及四个庄頭保留事件及村落數量。,example_pool_initial_batch03_reviewed.csv,0
+44564,華隆 變更 土地 效率 快速 確實 罕見 。,華隆 變更 土地 效率 快速 確實 罕見 。,15,keep,公司、土地變更與速度罕見的描述完整。,example_pool_initial_batch03_reviewed.csv,0
+12712,最後 車子 撞上 路旁 店家 招牌 才停住，,上尾 車 挵著 路邊 店頭家 招牌 才 停落來 ，,16,keep,挵著和停落來保留撞擊及停車結果。,example_pool_initial_batch03_reviewed.csv,0
+44908,吳祥木 之前 擔任 棒協 技術 顧問 ，,吳祥木 進前 擔任 棒協 技術 顧問 ，,14,keep,進前表示之前，人名及顧問職務一致。,example_pool_initial_batch03_reviewed.csv,0
+61872,產地 毛豆 價格 一斤 二十多塊 ，,產地 毛豆 價數 一斤 二十外箍 ，,13,keep,價數與二十外箍保留產地每斤價格。,example_pool_initial_batch03_reviewed.csv,0
+42432,可以 看到 長達 八百公尺 的 捕鳥網 ，,會使 看著 長到 八百公尺 的 掠鳥網仔 ，,15,keep,會使看著和掠鳥網仔保留動作及網具長度。,example_pool_initial_batch03_reviewed.csv,0
+56394,戴著 項鍊 的 第十六宮 張春娘 ，,戴著 袚鍊 的 第三十六間 張春娘 ，,13,remove,第十六改為第三十六，宮也改成間。,example_pool_initial_batch03_reviewed.csv,0
+55869,碰上 意外 大家 也是 嚇一跳 。,拄著 意外 逐家 嘛是 驚一趒 。,12,keep,拄著、逐家與驚一趒保留意外及眾人反應。,example_pool_initial_batch03_reviewed.csv,0
+5709,有虎頭 不該是 蛇尾 。,有好頭 不該是 蛇尾 。,9,uncertain,好頭保留正面開端，但虎頭蛇尾的對應意象減弱。,example_pool_initial_batch03_reviewed.csv,0
+5543,最可笑的是 ，,上可笑的是 ，,6,keep,上可笑保留最高程度。,example_pool_initial_batch03_reviewed.csv,0
+33322,就會 舉辦 一次 遶境 祈安 賜福 會香 ，,都會 舉辦 一擺 踅街 祈安 賜福 會香 ，,15,uncertain,踅街是否足以指稱宗教遶境，片段用詞仍待確認。,example_pool_initial_batch03_reviewed.csv,0
+42934,情緒 激動的 揮舞著手 ，,心情 激動的 舞弄著手 ，,10,keep,激動及舞弄手部的動作均保留。,example_pool_initial_batch03_reviewed.csv,0
+15586,日本的 一所 大學，,日本的 一所 大學 ，,8,keep,日本及一所大學的指涉完整。,example_pool_initial_batch03_reviewed.csv,0
+47585,看過 搭捷運 送信的 郵差 嗎 ？,看過 坐捷運 送批的 郵差 嗎 ？,12,keep,坐捷運與送批保留交通方式、職業及工作。,example_pool_initial_batch03_reviewed.csv,0
+62182,宗教 給 她 心靈 方面的 安慰 ，,宗教 予 伊 心靈 方面的 安慰 ，,12,keep,予伊對應給她，宗教安慰保留。,example_pool_initial_batch03_reviewed.csv,0
+33679,屏東縣政府 接下 陳情書 ，,屏東縣政府 接落 陳情書 ，,11,keep,接落保留縣府收下陳情書的動作。,example_pool_initial_batch03_reviewed.csv,0
+20861,慢火 燉煮的 燒酒雞 ，,文火 燖煮的 燒酒雞 ，,9,keep,文火及燖煮保留慢火燉煮方式。,example_pool_initial_batch03_reviewed.csv,0
+34134,高雄的 城市 規劃 就是 日本人 奠下 基礎 。,高雄的 城市 規劃 就是 日本人 奠下 基礎 。,17,keep,城市、規劃及奠基者資訊相同。,example_pool_initial_batch03_reviewed.csv,0
+40414,台鐵 高雄火車站 在 二十六日 晚間 ，,臺鐵 高雄火車站 佇 二十六號 暗時 ，,15,keep,佇、二十六號及暗時保留車站事件的日期與時段。,example_pool_initial_batch03_reviewed.csv,0
+58968,親身 體驗 製作 好吃的 炒芋頭冰 ，,親身 體驗 製作 好食的 炒芋仔冰 ，,14,keep,好食與芋仔冰保留食品評價及品項。,example_pool_initial_batch03_reviewed.csv,0
+60471,飲酒 喧嘩 蒐證 群眾 圍毆 稽查員,啉酒 嘩嘩滾 蒐證 群眾 圍咧拍 稽查員,13,keep,啉酒、嘩嘩滾與圍咧拍保留飲酒喧嘩及圍毆動作。,example_pool_initial_batch03_reviewed.csv,0
+13589,以及 中國政協委員 的 資格。,以及 中國種拹委員 的 資格 。,12,remove,政協改成種拹，機關名稱失真。,example_pool_initial_batch03_reviewed.csv,0
+31638,當時有 民眾 在玩 飛鏢 ，,當時有 民眾 佇耍 飛鏢 ，,10,keep,佇耍飛鏢保留進行中的活動。,example_pool_initial_batch03_reviewed.csv,0
+44042,恐怕會 收到 一千元 以上的 罰單 。,恐驚會 收著 一千箍 以上的 罰單 。,14,keep,恐驚會與一千箍保留不確定語氣及罰單金額。,example_pool_initial_batch03_reviewed.csv,0
+9599,詳細 起火 原因 有待調查。,詳細 著火燒 原因 就等調查 。,11,uncertain,就等能否表達有待釐清，時態語氣存疑。,example_pool_initial_batch03_reviewed.csv,0
+10024,更是 主要 關鍵。,較是 主要 關鍵 。,7,uncertain,較是可能表示比較像，原文更是用於強調重要性。,example_pool_initial_batch03_reviewed.csv,0
+3250,命名為 「 大潭站 」 ﹔,號名做 「 大潭站 」 ﹔,9,keep,號名做對應命名為，站名一致。,example_pool_initial_batch03_reviewed.csv,0
+18752,從 明年的 一月 開始，,對 明年的 一月 開始 ，,9,keep,對保留起算點，明年一月一致。,example_pool_initial_batch03_reviewed.csv,0
+63298,除了 慕名 來到 台灣的 外國 球員 ，,除了 慕名 來到 臺灣的 外國 球員 ，,14,keep,臺灣、慕名前來及外國球員資訊完整。,example_pool_initial_batch03_reviewed.csv,0
+31515,遊民 馬上 霸佔 躺在 那裡 ，,遊民 馬上 霸佔 倒佇 遐 ，,11,keep,倒佇遐對應躺在那裡，霸佔動作保留。,example_pool_initial_batch03_reviewed.csv,0
+4538,為了 吸引 更多的 長輩 ，,為著 吸引 較濟的 序大 ，,10,keep,為著、較濟與序大對應目的、數量及長輩。,example_pool_initial_batch03_reviewed.csv,0
+48334,縣政府 和 日商 集團 簽下 合作書 ；,縣政府 佮 日商 集團 簽落 合作書 ；,14,keep,佮與簽落保留簽約雙方及完成動作。,example_pool_initial_batch03_reviewed.csv,0
+7042,政府 給民眾的 訊息 還 自相矛盾 ，,政府 號民眾的 訊息 猶 燒貼黜 ，,14,uncertain,燒貼黜是否表達互相矛盾，且號的授予用法存疑。,example_pool_initial_batch03_reviewed.csv,0
+47904,未來 主要的 變革 ，,未來 主要的 變革 ，,8,keep,未來、重要程度及變革均保留。,example_pool_initial_batch03_reviewed.csv,0
+9594,在 消防人員 灌救後，,佇 消防人員 灌救後 ，,9,keep,佇建立時間關係，救援者與救援事件一致。,example_pool_initial_batch03_reviewed.csv,0
+7802,為 南部的 災民 祈福 。,為 南部的 災民 祈福 。,9,keep,祈福動作、對象及地區相同。,example_pool_initial_batch03_reviewed.csv,0
+228,而且 揚言 北上 加入 靜坐 。,而且 唱聲 上北 加入 靜坐 。,11,keep,唱聲及上北保留公開表態與北上動作。,example_pool_initial_batch03_reviewed.csv,0
+35648,而且 主動 調降 核定的 營業額 。,而且 主動 調降 核定的 營業額 。,13,keep,主動調降及核定營業額資訊完整。,example_pool_initial_batch03_reviewed.csv,0
+30266,現在 高公局 預定在 一年半 左右 ，,這馬 高公局 預定佇 一年半 左右 ，,14,keep,這馬及預定佇保留現在與預定期間。,example_pool_initial_batch03_reviewed.csv,0
+765,造成 目前 嚴峻 局勢的 起因，,造成 目前 嚴峻 局勢的 起因 ，,12,keep,因果及目前局勢嚴峻程度均保留。,example_pool_initial_batch03_reviewed.csv,0
+41252,就連 捐血站 現場 也是 幾位 民眾 ，,都和 捐血站 現場 嘛是 幾位 民眾 ，,14,remove,都和未保留就連的遞進關係。,example_pool_initial_batch03_reviewed.csv,0
+39420,忍痛 苦撐 不敢 妄望 漲價 。,忍疼 苦牚 毋敢 戇想 起價 。,11,keep,忍疼、戇想及起價保留苦撐和不敢期待漲價的意思。,example_pool_initial_batch03_reviewed.csv,0
+20618,一個 六十元 的 台鐵 排骨便當 ，,一个 六十箍 的 臺鐵 排骨便當 ，,13,keep,一个及六十箍保留數量與價格，商品一致。,example_pool_initial_batch04_reviewed.csv,0
+56449,增加 接觸 客人 身體 的 方法 。,增加 磕 人客 身軀 的 方法 。,12,remove,磕把一般接觸改為碰撞動作。,example_pool_initial_batch04_reviewed.csv,0
+29079,化解了 一場 危機 。,化解了 一場 危機 。,8,keep,危機已化解的結果完整。,example_pool_initial_batch04_reviewed.csv,0
+7461,吃海鮮引發蕁麻疹，,才 海鮮 引發 秤膜 ，,9,remove,才海鮮未保留食用動作。,example_pool_initial_batch04_reviewed.csv,0
+25821,當時 金城國中 國三 學生 正在 游泳池 上課 ，,當時 金城國中 國三 學生 拄佇咧 游泳池 上課 ，,18,keep,拄佇咧表正在進行，學校年級和上課地點一致。,example_pool_initial_batch04_reviewed.csv,0
+42258,情況 已經 穩定 下來 。,情形 已經 穩定 落來 。,9,keep,穩定落來保留情況趨穩的變化。,example_pool_initial_batch04_reviewed.csv,0
+9093,對 上級 交代 來者不拒，,對 頂司 交代 無䖙四 ，,10,remove,無䖙四未表達來者不拒或一概接受上級交代。,example_pool_initial_batch04_reviewed.csv,0
+49830,體會 獨居 長輩 也是 需要 關懷 ，,體會 獨居 序大 嘛是 需要 關懷 ，,13,keep,序大和嘛是保留長輩及也需要關懷的意思。,example_pool_initial_batch04_reviewed.csv,0
+36174,他說 不敢 相信 鳳飛飛 走了 。,伊講 毋敢 相信 鳳飛飛 過往矣 。,12,keep,過往矣保留走了指去世的委婉語意。,example_pool_initial_batch04_reviewed.csv,0
+42762,時尚感 十足 可以 當成 裝飾品 。,時尚感 十足 會使 當做 妝娗物 。,13,uncertain,可當成的情態保留，妝娗物的用字仍待確認。,example_pool_initial_batch04_reviewed.csv,0
+15525,就這樣 當街 砍傷 女子的 頸部，,都按呢 加等 坎傷 女子的 頷捲 ，,13,remove,加等未表達在街上行兇的地點。,example_pool_initial_batch04_reviewed.csv,0
+35616,高雄市 有一間 寺廟 ，,高雄市 有一間 寺廟 ，,9,keep,地點、單位和寺廟資訊相同。,example_pool_initial_batch04_reviewed.csv,0
+22052,從 「 吃 生魚片 」 了解 日本文化,對 「 食 さしみ 」 了解 日本文化,13,remove,生魚片改為日文假名，偏離漢字台語示範用途。,example_pool_initial_batch04_reviewed.csv,0
+63647,結果 潘姓 屋主 的 住家 周圍 ，,結果 姓潘 厝主 的 徛家 四箍圍 ，,12,keep,姓潘、厝主和四箍圍保留人物及住宅周遭。,example_pool_initial_batch04_reviewed.csv,0
+32724,石斑魚 倍增計畫 根本 不可能 達成 。,石斑魚 倍增計畫 根本 無可能 達成 。,15,keep,無可能保留否定及計畫達成條件。,example_pool_initial_batch04_reviewed.csv,0
+16217,是 台電 卸煤 碼頭的 預定地，,是 臺電 落湠 碼頭的 預定地 ，,12,keep,落湠對應卸煤，台電及預定地保留。,example_pool_initial_batch04_reviewed.csv,0
+22925,就像是 在 研究院路 開越野車 ，,都親像 佇 研究院路 開越野車 ，,13,keep,親像與佇保留比喻及開車地點。,example_pool_initial_batch04_reviewed.csv,0
+29602,也讓 埔里鎮 一棵 百年 珍貴 老樹 被吹斷 。,嘛予 埔里鎮 一欉 百年 珍貴 老樹 被吹斷 。,17,keep,嘛予和一欉保留使役及老樹數量。,example_pool_initial_batch04_reviewed.csv,0
+40288,總共 只有 一百二十一元 ，,總共 干焦 一百二十一箍 ，,11,keep,干焦與箍保留僅有的金額。,example_pool_initial_batch04_reviewed.csv,0
+21360,入夜後 下雪 情勢 加大 ，,入暝後 落雪 情勢 加大 ，,10,keep,入暝和落雪保留夜間及降雪增強。,example_pool_initial_batch04_reviewed.csv,0
+49908,在 立委 陳唐山 許多人 的 陪同 之下 ，,佇 立委 陳唐山 誠濟人 的 陪同 之下 ，,15,keep,佇與誠濟保留立委及多人陪同。,example_pool_initial_batch04_reviewed.csv,0
+9622,大家 合力 拉繩，,逐家 合力 鳩索 ，,7,uncertain,鳩索是否表示拉繩而非處理繩索，仍待確認。,example_pool_initial_batch04_reviewed.csv,0
+14212,跑到 台北市 大直橋 玩跳河，,走到 臺北市 大直橋 耍跳河 ，,12,keep,走到與耍保留跑去橋上玩跳河的動作。,example_pool_initial_batch04_reviewed.csv,0
+40341,如今 經濟 不景氣 每個月 演出 剩下 十場 ，,到今 經濟 無景氣 逐個月 演出 賰 十場 ，,17,keep,逐個月與賰保留頻率及減至十場。,example_pool_initial_batch04_reviewed.csv,0
+10384,釋出 一百萬個 免費座位，,釋出 一百萬个 免費座位 ，,11,keep,免費座位和一百萬的數量一致。,example_pool_initial_batch04_reviewed.csv,0
+13326,車子 才停下來，,車 才停落來 ，,7,keep,才停落來保留直到某時才停的語氣。,example_pool_initial_batch04_reviewed.csv,0
+31206,白閔傑 不但 知情 而且 放任 買票 ，,白閔傑 毋但 知情 而且 放任 買票 ，,14,keep,毋但保留並列遞進，人名與行為一致。,example_pool_initial_batch04_reviewed.csv,0
+35361,還是得 繼續 再加強 。,猶是著 繼續 閣加強 。,9,keep,著與閣保留仍需繼續加強。,example_pool_initial_batch04_reviewed.csv,0
+29019,幸好 張姓 男子 跟 家人 也在 不遠處 戲水 ，,好佳哉 姓張 查埔 佮 厝內人 嘛佇 這跤兜 耍水 ，,17,uncertain,這跤兜指這附近，但原文不遠處的相對位置略有改變。,example_pool_initial_batch04_reviewed.csv,0
+6467,不像 棒球 那樣 受矚目 ，,無像 棒球 按呢 岫足揍 ，,10,remove,岫足揍未表達受到注目的意思。,example_pool_initial_batch04_reviewed.csv,0
+11622,勾結 詐騙集團，,勾結 詐騙集團 ，,7,keep,勾結對象與動作相同。,example_pool_initial_batch04_reviewed.csv,0
+31625,突然從 桌子 後方 飛過來 一支 飛鏢 ，,忽然對 桌仔 後面 飛過來 一支 飛鏢 ，,15,keep,對與桌仔後面保留飛鏢來向及數量。,example_pool_initial_batch04_reviewed.csv,0
+7089,停止 農業 供水 ，,停止 農鋏 供水 ，,7,remove,農鋏未保留農業供水的用途。,example_pool_initial_batch04_reviewed.csv,0
+54334,這回 不是 救火 只是 變成 送水 ，,這回 毋是 救火 只是 變成 送水 ，,13,keep,毋是保留否定，救火與送水的事件對照完整。,example_pool_initial_batch04_reviewed.csv,0
+36525,最後 可以 變成 一次 吃 五百公斤 。,上尾 會當 變成 一擺 食 五百公斤 。,14,keep,會當、一擺與食保留能力、頻率及重量。,example_pool_initial_batch04_reviewed.csv,0
+39175,只是 不管 大小 看到 全部 採下 。,只是 不管 大細 看著 全部 挽落 。,13,keep,大細及挽落保留無論大小都採下。,example_pool_initial_batch04_reviewed.csv,0
+20551,業者 把 戰線 拉到 麵條 外型上 ，,業者 共 戰線 搝到 麵條 外型上 ，,13,keep,共與搝保留把競爭延伸到麵條外觀的比喻。,example_pool_initial_batch04_reviewed.csv,0
+22637,都是 可回收 再利用 的 材料 ，,攏是 通回收 閣利用 的 材料 ，,12,keep,攏是、通與閣保留皆可回收再使用。,example_pool_initial_batch04_reviewed.csv,0
+96,抗議 警察 施暴 學界 串聯 靜坐,抗議 警察 施暴 學界 串聯 靜坐,12,keep,抗議原因、串聯者及靜坐行動相同。,example_pool_initial_batch04_reviewed.csv,0
+25696,因為 當初 兌獎 辦法 有規定 ，,因為 當初 蛻種 辦法 有規定 ，,12,remove,蛻種未表達領取獎項的程序。,example_pool_initial_batch04_reviewed.csv,0
+25316,認定 攤販 擋到 防火巷 開罰 ，,認定 攤販 擋著 防火巷 開罰 ，,12,keep,擋著保留攤販阻擋防火巷的開罰原因。,example_pool_initial_batch04_reviewed.csv,0
+25191,但是 驗出 也有 塑化劑 成分 ，,毋過 驗出 嘛有 塑化劑 成分 ，,12,keep,毋過與嘛有保留轉折及另驗出成分。,example_pool_initial_batch04_reviewed.csv,0
+48728,比起 搖桿 操作 的 傳統 電動 輪椅 ，,比起 枴仔 操作 的 傳統 電動 輪椅 ，,14,uncertain,枴仔是否指輪椅的控制搖桿，仍待確認。,example_pool_initial_batch04_reviewed.csv,0
+53839,靠 媽媽 一萬多元 的 收入 。,靠 老母 一萬外箍 的 收入 。,11,keep,老母與一萬外箍保留收入來源與金額。,example_pool_initial_batch04_reviewed.csv,0
+16033,進行 第三天 的 演習，,進行 第三工 的 演習 ，,9,keep,第三工對應第三天，演習事件一致。,example_pool_initial_batch04_reviewed.csv,0
+12922,準備 在外頭 打地舖。,準備 佇外頭 睏吐奇 。,9,uncertain,睏吐奇是否專指在地上鋪床睡，仍待確認。,example_pool_initial_batch04_reviewed.csv,0
+50606,在 台糖 甘蔗田 有 不少的 田鼠 ，,佇 臺糖 甘蔗田 有 袂少的 田鼠 ，,13,keep,佇與袂少保留地點及田鼠數量。,example_pool_initial_batch04_reviewed.csv,0
+54709,侯姓 負責人 一家 八個人 ，,姓侯 負責人 一家口 八个人 ，,11,keep,姓侯、一家口與八个人保留身分及人數。,example_pool_initial_batch04_reviewed.csv,0
+11426,陳雲林來 封台中港路 影響十萬輛車次,陳雲林 來 封 臺中港路 影響 十萬台 車誓,16,uncertain,車誓是否表示車次仍待確認，計量用字有疑義。,example_pool_initial_batch04_reviewed.csv,0
+44327,吊車 的 吊鉤 沒有收 導致 意外 。,吊車 的 吊鉤 無修 致使 意外 。,13,remove,無修改成未維修，原文是吊鉤未收起。,example_pool_initial_batch04_reviewed.csv,0
+35278,幸好 傍晚 傳來 好消息 ，,好佳哉 暗頭仔 傳來 好消息 ，,10,keep,好佳哉和暗頭仔保留慶幸及傍晚。,example_pool_initial_batch05_reviewed.csv,0
+62955,吳純裕 運用 生肖 結合 字體 ，,吳純裕 運用 生相 結合 字樣 ，,12,keep,生相對應生肖，人物與字樣設計保留。,example_pool_initial_batch05_reviewed.csv,0
+7542,八月 五日 上午 十一點 ，,八月 餓號 早起 汁一點 ，,10,remove,餓號及汁一點未正確保留五日及十一點。,example_pool_initial_batch05_reviewed.csv,0
+4308,「 海角二號 」 最晚到 菲律賓 ，,「 海角二號 」 上萬到 菲律賓 ，,13,remove,上萬未表達最晚的時限。,example_pool_initial_batch05_reviewed.csv,0
+57137,仍然 提供 愛心 便當 給 弱勢 學生 。,猶原 提供 愛心 便當 予 弱勢 學生 。,14,keep,猶原與予保留持續提供及受益對象。,example_pool_initial_batch05_reviewed.csv,0
+46941,不會有 爆發性 的 股價 波動 。,袂有 爆發性 的 股價 波動 。,12,keep,袂有保留否定，股價波動及程度一致。,example_pool_initial_batch05_reviewed.csv,0
+17339,保證 自我提高 要求，,保證 自我提高 要求 ，,9,keep,保證與提高自我要求的內容完整。,example_pool_initial_batch05_reviewed.csv,0
+25541,差點 將 小朋友 悶死 的 意外 ，,臨臨仔 共 小朋友 翕死 的 意外 ，,12,keep,臨臨仔及翕死保留險些悶死的事故語意。,example_pool_initial_batch05_reviewed.csv,0
+34730,校方 擔心 學生 受影響 ，,校方 擔心 學生 受影響 ，,10,keep,擔心者及受影響者一致。,example_pool_initial_batch05_reviewed.csv,0
+57603,最近 開始 進入 採收期 。,最近 開始 進入 採收期 。,10,keep,最近及採收期開始的時間關係完整。,example_pool_initial_batch05_reviewed.csv,0
+49204,原本 準備 按照 班表 上班 ，,原本 準備 按照 班表 上班 ，,11,keep,原計畫及依班表工作的方式一致。,example_pool_initial_batch05_reviewed.csv,0
+19199,談到 中國 發展 特定 領域的 軍事 作戰 能力，,談到 中國 發展 特定 領域的 軍事 作戰 能力 ，,18,keep,國家、領域與作戰能力的資訊完整。,example_pool_initial_batch05_reviewed.csv,0
+48024,第一個 念頭 就是 分享 ，,第一的 念頭 就是 分享 ，,10,keep,第一的保留先後順位，分享的意圖一致。,example_pool_initial_batch05_reviewed.csv,0
+3311,不能 開源 只好 節流 ，,袂用 開源 只好 節流 ，,9,keep,袂用保留不能，開源及節流的關係一致。,example_pool_initial_batch05_reviewed.csv,0
+23929,這架 飛機 上周日 又剛剛 被 電話恐嚇 。,這台 飛機 等禮拜日 閣拄拄 被 電話恐喝 。,16,remove,等禮拜日未保留已過的上周日。,example_pool_initial_batch05_reviewed.csv,0
+59047,說起來 實在 不合理 。,講起來 實在 無合理 。,9,keep,講起來及無合理保留評價語氣。,example_pool_initial_batch05_reviewed.csv,0
+24269,龜山島 因為 風大 ，,龜山島 因為 風大 ，,8,keep,島名與風大的原因一致。,example_pool_initial_batch05_reviewed.csv,0
+61286,業者 開出 八小時 九百元 薪資 。,業者 開出 八點鐘 九百箍 薪水 。,13,keep,八點鐘及九百箍保留工時與薪資。,example_pool_initial_batch05_reviewed.csv,0
+2380,和 美國之音 的 中文網站 都受害 。,佮 美國之音 的 中文網站 攏受害 。,14,keep,佮與攏保留並列且全數受害。,example_pool_initial_batch05_reviewed.csv,0
+61,對他 有著 深深 感恩 和 尊敬 。,對伊 有著 深深 感恩 佮 尊敬 。,12,keep,伊與佮保留感恩及尊敬的對象。,example_pool_initial_batch05_reviewed.csv,0
+47176,海產店 員工 站起來 想要 阻止 ，,海產店 員工 徛起來 想欲 阻止 ，,13,keep,徛起來與想欲保留動作及阻止意圖。,example_pool_initial_batch05_reviewed.csv,0
+13879,讓他們 很頭疼。,予𪜶 真頭疼 。,7,keep,予𪜶與真保留使役及困擾程度。,example_pool_initial_batch05_reviewed.csv,0
+20557,就在 廣告 招牌 寫上 ，,都佇 廣告 招牌 寫著 ，,9,uncertain,寫著可能表示招牌已有文字，原文偏向寫上的動作。,example_pool_initial_batch05_reviewed.csv,0
+15534,卻發生 溺水意外，,煞發生 跋落水意外 ，,8,uncertain,跋落水明確表示跌入水中，但原文未交代如何溺水。,example_pool_initial_batch05_reviewed.csv,0
+6179,日本 駐台灣 代表 Saito Masaki （ 齋藤正樹 ） ，,日本 駐臺灣 代表 Saito Masaki （ 齊重正樹 ） ，,25,remove,括號內漢字姓名改為齊重正樹。,example_pool_initial_batch05_reviewed.csv,0
+21929,聯合 將 出貨 價格 ，,聯合 共 出貨 價數 ，,8,keep,共與價數保留處置結構及出貨價格。,example_pool_initial_batch05_reviewed.csv,0
+55009,正港的 高雄味 震撼 這些 外國人 ；,正港的 高雄味 震撼 遮的 外國人 ；,14,keep,正港與遮的保留地方特色及受影響對象。,example_pool_initial_batch05_reviewed.csv,0
+2488,認為 改革 開放 徹底 改變了 中國人民 ，,認為 改革 開放 徹底 皆變了 中國人民 ，,16,remove,皆變未保留改革開放改變人民的施受關係。,example_pool_initial_batch05_reviewed.csv,0
+60955,一台 價值 四千元 的 吸塵器 ，,一台 價值 四千箍 的 吸塵器 ，,12,keep,一台及四千箍保留商品數量及價格。,example_pool_initial_batch05_reviewed.csv,0
+60583,消防隊 人員 處理 很困難 。,消防隊 人員 處理 真困難 。,11,keep,真困難保留處理難度與執行者。,example_pool_initial_batch05_reviewed.csv,0
+4846,自由時報 記者 劉婉君 台南 麻豆 報導,自由時報 記者 劉婉君 臺南 麻豆 報導,15,keep,媒體、人名及報導地點一致。,example_pool_initial_batch05_reviewed.csv,0
+26989,為 台灣 贏得 德國 紐倫堡 金牌獎 這個 榮譽 ，,為 臺灣 贏得 德國 紐倫堡 金牌獎 這个 榮譽 ，,18,keep,金牌獎名稱、受益者及榮譽資訊一致。,example_pool_initial_batch05_reviewed.csv,0
+53889,雖然 電信 業者 提供 一些 優惠 ；,雖然 電信 業者 提供 一寡 優惠 ；,13,keep,一寡對應一些，電信業者及優惠保留。,example_pool_initial_batch05_reviewed.csv,0
+6353,以 一個半月 的 時間 ，,用 這個半月 的 時間 ，,9,remove,這個半月將一個半月的時長改為指示語。,example_pool_initial_batch05_reviewed.csv,0
+7370,把客家菜中太「鹹」的部分去掉，,共 客家菜 中 傷 「 鹹 」 的 部份 去掉 ，,15,keep,共與傷鹹保留處置動作及過鹹的程度。,example_pool_initial_batch05_reviewed.csv,0
+33904,沒有 一個是 真正的 失主 。,無 一个是 真正的 失主 。,11,keep,無一个保留全數否定及失主身分。,example_pool_initial_batch05_reviewed.csv,0
+52184,校方 緊急 拉起 封鎖線 ，,校方 緊急 擢起 封鎖線 ，,10,uncertain,擢起能否表示架設封鎖線，需確認動詞搭配。,example_pool_initial_batch05_reviewed.csv,0
+3336,民視新聞 黃文玲 綜合報導,民視新聞 黃文玲 綜合報導,11,keep,媒體、記者與綜合報導資訊一致。,example_pool_initial_batch05_reviewed.csv,0
+5785,一下子 又擔憂 ，,這會猶 閣擔憂 ，,7,uncertain,這會猶可能表示目前仍然，未明確保留一下子又的反覆。,example_pool_initial_batch05_reviewed.csv,0
+41675,她 表示 願意 不要 再 追究 。,伊 表示 願意 莫 閣 追究 。,11,keep,莫閣保留不再追究的意願。,example_pool_initial_batch05_reviewed.csv,0
+1976,屏東縣政府 和 竹田鄉公所 ，,屏東縣政府 佮 竹田鄉公所 ，,12,keep,佮保留兩個機關的並列。,example_pool_initial_batch05_reviewed.csv,0
+291,由於 勞委會 主委 王如玄 在 行政院 開會 ，,由於 勞委會 主委 王如玄 佇 行政院 開會 ，,17,keep,佇標示開會地點，人名職務一致。,example_pool_initial_batch05_reviewed.csv,0
+2667,是 她 以前 沒看過的 情治人員 報告 ，,是 伊 以前 無看過的 情治人員 報告 ，,15,keep,伊和無看過保留人物及未曾見過的報告。,example_pool_initial_batch05_reviewed.csv,0
+40996,但是 病情 嚴重 會產生 神經性 後遺症 ，,毋過 病情 嚴重 會產生 神經性 病尾 ，,16,keep,毋過與病尾保留轉折和神經性後遺症。,example_pool_initial_batch05_reviewed.csv,0
+29359,但是 他 仍然 堅稱 自己 沒有 踢到狗 ，,毋過 伊 猶原 堅稱 家己 無 踢著狗 ，,15,keep,猶原、家己與無踢著保留持續否認。,example_pool_initial_batch05_reviewed.csv,0
+38420,因為 有 四名 水泥廠 作業人員 ，,因為 有 四名 紅毛塗搶 作業人員 ，,13,remove,紅毛塗搶疑似把廠改成搶，工作場所失真。,example_pool_initial_batch05_reviewed.csv,0
+41125,受到 大雨 波及 的 還有 萬大大橋 ，,受著 大雨 牽拖 的 猶有 萬大大橋 ，,14,keep,受著與猶有保留受雨影響及另有一處。,example_pool_initial_batch05_reviewed.csv,0
+35322,最快 要到 十八日 才有 機會 搶通 。,上緊 愛到 十八號 才有 機會 搶通 。,14,keep,上緊與十八號保留最快可搶通的日期。,example_pool_initial_batch05_reviewed.csv,0
+7211,這幾天午後陣雨的範圍和面積，,這幾工 中晝後 陣號 的 範圍 佮 面積 ，,14,remove,陣號未表達陣雨。,example_pool_initial_batch05_reviewed.csv,0
+12073,現在 頭 會 亂抖亂動，,這馬 頭 會 亂顫亂重 ，,9,remove,亂重未保留頭部亂動。,example_pool_initial_batch05_reviewed.csv,0

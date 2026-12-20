@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "length_upper_bounds": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    "above 100"
+  ],
+  "counts": {
+    "test": [
+      11,
+      44,
+      24,
+      9,
+      4,
+      8
+    ],
+    "candidates": [
+      184,
+      5344,
+      2205,
+      555,
+      192,
+      143
+    ],
+    "development": [
+      11,
+      44,
+      24,
+      9,
+      4,
+      8
+    ],
+    "example_pool": [
+      110,
+      440,
+      240,
+      90,
+      40,
+      80
+    ]
+  },
+  "group": "Nearest preceding 報導 line, heuristic only. One selection per group.",
+  "leakage": "No cross-split normalized substring, 10-gram or partial_ratio >=80 on full source and target. Test lengths used for sampling.",
+  "alignment": "Automatic filters only. Review pending. Candidates include selected rows. Do not use old splits together with these.",
+  "inputs": {
+    "raw/icorpus_ka1_han3-ji7-master/語料/原始華語.txt": "9c6dd3168c204dcfeabadb3b7e6ef9b5f1f0aef72ec3e607d07f4c47d1f7cf08",
+    "raw/icorpus_ka1_han3-ji7-master/語料/自動標人工改漢字.txt": "5fcc2959b4c7853d3090907a30a2f20899c7a591ee09f3683e7bbb7f90d5eaf7",
+    "splits/test.jsonl": "be8e97e147d2097ef6c59ca95445914d3548dc0fc9d621808934ac7e04c75fbe",
+    "processed/icorpus_leakage_filtered.csv": "b1c02c4bcc8d25fec7b423de61b2efe11f58d2b1151d48f4f4f63ef751df77b7",
+    "splits/dev_review_log.csv": "05793c006392501adb2c67949d7a15fc9f8b6f1c78173e8b7e3e2aae85d0a3ce",
+    "splits/pool_review_log.csv": "41c914ad35f287bed45d80bae2c2fb54fb180e173b9a3606872ae87080839376"
+  },
+  "script": "9f466f74bae63b248fd821322647ac997998f97098a1125fe8851db743ca853e",
+  "outputs": {
+    "candidates.jsonl": "aedbaa6d7f53dae27b85716743b507af2b89b2081cb765c8fb2b7d60537aecba",
+    "development.jsonl": "a19a4aed672f76886ca405cfa26114db70e5a6ba7b768ef576e2d73dfd0ea129",
+    "development_inputs.jsonl": "377fc4e1b3384298f508904ab491e909c4a31f538b8299b9c3296dce53e152a1",
+    "development_references.jsonl": "a79f84530d0d3d099174ae9bed3e1b37ada1fcedfb618e5977f8802401b8db04",
+    "example_pool.jsonl": "9bce5baf6af2f506a08a9ff9ecac02fd085ad721c7fbf8b5621914b59a592ce8",
+    "review.csv": "1330e22959435802572675f780f418839614eaf14a4737652e0dd12d23e6c95c"
+  }
+}

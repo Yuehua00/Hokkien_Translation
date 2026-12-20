@@ -1,0 +1,11 @@
+# Unpinned dependency inventory. This is not a frozen reproduction environment.
+torch
+transformers
+accelerate
+safetensors
+sentencepiece
+numpy
+pandas
+rapidfuzz
+pyarrow
+odfpy

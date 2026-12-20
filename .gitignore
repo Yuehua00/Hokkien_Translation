@@ -1,0 +1,44 @@
+# Models and local environments
+models/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Generated archives, runtime logs and new inference runs
+*.zip
+*.log
+results/runs/
+
+# Local only: paper drafts and handoff notes
+archive/paper/
+CODEX_HANDOFF.md
+
+# Redistribution terms not confirmed: MOE dictionary, iCorpus-100, and files derived from them
+data/raw/kautian.ods
+data/raw/icorpus-100/
+data/splits/test*.jsonl
+data/processed/fuzzy_review.csv
+data/processed/leakage_excluded.csv
+data/processed/pool_overlap_excluded.csv
+results/development_dictionary_*
+results/smoke_a0_a3_qwen3_8b.jsonl
+
+# Large intermediates written by scripts/preprocessing
+data/processed/icorpus_*.csv
+data/processed/leakage_review_log.csv
+data/processed/pool_leakage_filtered.csv
+data/processed/pool_overlap_log.csv
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

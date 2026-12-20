@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Keep bytes exact: manifests and stored results record SHA-256 hashes of these files.
+data/** -text
+results/** -text
+archive/** -text
