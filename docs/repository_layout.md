@@ -60,4 +60,4 @@ python scripts/export_splits.py
 
 前四支腳本會重建 `data/processed/` 中未收錄的大型中間檔。人工與模型輔助的審查結果保存在 `*_reviewed.csv`，腳本會直接讀取。
 
-`note.md` 保存早期實驗紀錄，最新彙整以 [v3_results.md](../v3_results.md) 為準。
+`note.md` 保存早期實驗紀錄，主要結果以 [README](../README.md) 與 `src/score.py` 的輸出為準。

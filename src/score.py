@@ -125,7 +125,7 @@ def score_test_model(model):
         pair = " / ".join(f"{chrf(stats[a][part].sum(0)):.2f}" for a in ("T5", "T6"))
         lines.append(f"similarity {name}: copy {copied:.2f}  T5 / T6 {pair}")
 
-    # Fixed diagnostic word lists, documented in v3_results.md, Section 10.
+    # Fixed diagnostic word lists. They were compiled after inspecting test outputs.
     lexicon = read_json(ROOT / "configs/lexicon.json")
     hokkien, mandarin = lexicon["hokkien"], lexicon["mandarin"]
     targets = [(i, w) for i in ids for w in hokkien if w in reference[i] and w not in source[i]]
