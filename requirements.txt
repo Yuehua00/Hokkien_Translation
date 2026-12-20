@@ -1,11 +1,2 @@
-# Unpinned dependency inventory. This is not a frozen reproduction environment.
-torch
-transformers
-accelerate
-safetensors
-sentencepiece
+# Scoring (src/score.py). src/run.py --dry-run and tests/ need only the standard library.
 numpy
-pandas
-rapidfuzz
-pyarrow
-odfpy

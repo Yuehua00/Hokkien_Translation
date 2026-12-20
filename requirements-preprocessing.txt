@@ -1,0 +1,6 @@
+# Corpus preparation (scripts/, data/independent_v*/build.py). Versions are not pinned.
+-r requirements.txt
+pandas
+pyarrow
+rapidfuzz
+matplotlib

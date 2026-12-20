@@ -1,6 +1,131 @@
 {
-  "test": {"data":"independent_v2/test_inputs.jsonl","arms":{"T0":["none",0],"T1":["random",4],"T2":["bm25",4],"T3":["ta",4],"T4":["random",32],"T5":["bm25",32],"T6":["ta",32]}},
-  "cross_model": {"data":"reconstructed_v3/development_inputs.jsonl","arms":{"G0":["none",0],"G1":["bm25",4],"G2":["ta",4],"G3":["bm25",32],"G4":["ta",32]}},
-  "shots": {"data":"reconstructed_v3/development_inputs.jsonl","arms":{"H1":["bm25",16],"H2":["ta",16],"H3":["bm25",64],"H4":["ta",64]}},
-  "reverse": {"data":"reconstructed_v3/development.jsonl","arms":{"R0":["none",0],"R1":["bm25",4],"R2":["ta",4],"R3":["bm25",32],"R4":["ta",32]}}
+  "A": {
+    "description": "baselines, original prompt",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "arms": {
+      "A0": {"method": "none", "k": 0},
+      "A1": {"method": "random", "k": 4},
+      "A2": {"method": "bm25", "k": 4}
+    }
+  },
+  "B": {
+    "description": "baselines, enhanced prompt",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "prompt": "enhanced",
+    "arms": {
+      "B0": {"method": "none", "k": 0},
+      "B1": {"method": "random", "k": 4},
+      "B2": {"method": "bm25", "k": 4}
+    }
+  },
+  "D": {
+    "description": "translation-aware selection",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "arms": {
+      "D1": {"method": "ta", "k": 4},
+      "D2": {"method": "coverage", "k": 4},
+      "D3": {"method": "rerank", "k": 4}
+    }
+  },
+  "E": {
+    "description": "weight ablation and small k",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "arms": {
+      "E1a": {"method": "alpha:0.25", "k": 4},
+      "E1b": {"method": "alpha:0.5", "k": 4},
+      "E1c": {"method": "alpha:0.75", "k": 4},
+      "E2_bm25_1": {"method": "bm25", "k": 1},
+      "E2_ta_1": {"method": "ta", "k": 1},
+      "E2_bm25_2": {"method": "bm25", "k": 2},
+      "E2_ta_2": {"method": "ta", "k": 2},
+      "E2_bm25_8": {"method": "bm25", "k": 8},
+      "E2_ta_8": {"method": "ta", "k": 8},
+      "E2_bm25_16": {"method": "bm25", "k": 16},
+      "E2_ta_16": {"method": "ta", "k": 16},
+      "E3_shuffle": {"method": "shuffle", "k": 4},
+      "E3_frequency": {"method": "frequency", "k": 4}
+    }
+  },
+  "F": {
+    "description": "32 and 64 shots",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "arms": {
+      "F1": {"method": "bm25", "k": 32},
+      "F2": {"method": "ta", "k": 32},
+      "F3": {"method": "bm25", "k": 64},
+      "F4": {"method": "ta", "k": 64}
+    }
+  },
+  "G": {
+    "description": "cross-model comparison",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "arms": {
+      "G0": {"method": "none", "k": 0},
+      "G1": {"method": "bm25", "k": 4},
+      "G2": {"method": "ta", "k": 4},
+      "G3": {"method": "bm25", "k": 32},
+      "G4": {"method": "ta", "k": 32}
+    }
+  },
+  "H": {
+    "description": "16 and 64 shots",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "arms": {
+      "H1": {"method": "bm25", "k": 16},
+      "H2": {"method": "ta", "k": 16},
+      "H3": {"method": "bm25", "k": 64},
+      "H4": {"method": "ta", "k": 64}
+    }
+  },
+  "R": {
+    "description": "Hokkien to Mandarin",
+    "data": "reconstructed_v3/development.jsonl",
+    "prompt": "reverse",
+    "arms": {
+      "R0": {"method": "none", "k": 0},
+      "R1": {"method": "bm25", "k": 4},
+      "R2": {"method": "ta", "k": 4},
+      "R3": {"method": "bm25", "k": 32},
+      "R4": {"method": "ta", "k": 32}
+    }
+  },
+  "S": {
+    "description": "five-seed controls",
+    "data": "reconstructed_v3/development_inputs.jsonl",
+    "arms": {
+      "S1_13": {"method": "random", "k": 4, "seed": 13},
+      "S1_21": {"method": "random", "k": 4, "seed": 21},
+      "S1_42": {"method": "random", "k": 4, "seed": 42},
+      "S1_87": {"method": "random", "k": 4, "seed": 87},
+      "S1_123": {"method": "random", "k": 4, "seed": 123},
+      "S2_13": {"method": "random", "k": 32, "seed": 13},
+      "S2_21": {"method": "random", "k": 32, "seed": 21},
+      "S2_42": {"method": "random", "k": 32, "seed": 42},
+      "S2_87": {"method": "random", "k": 32, "seed": 87},
+      "S2_123": {"method": "random", "k": 32, "seed": 123},
+      "S3_13": {"method": "shuffle", "k": 4, "seed": 13},
+      "S3_21": {"method": "shuffle", "k": 4, "seed": 21},
+      "S3_42": {"method": "shuffle", "k": 4, "seed": 42},
+      "S3_87": {"method": "shuffle", "k": 4, "seed": 87},
+      "S3_123": {"method": "shuffle", "k": 4, "seed": 123},
+      "S4_13": {"method": "shuffle", "k": 32, "seed": 13},
+      "S4_21": {"method": "shuffle", "k": 32, "seed": 21},
+      "S4_42": {"method": "shuffle", "k": 32, "seed": 42},
+      "S4_87": {"method": "shuffle", "k": 32, "seed": 87},
+      "S4_123": {"method": "shuffle", "k": 32, "seed": 123}
+    }
+  },
+  "T": {
+    "description": "independent test",
+    "data": "independent_v2/test_inputs.jsonl",
+    "arms": {
+      "T0": {"method": "none", "k": 0},
+      "T1": {"method": "random", "k": 4},
+      "T2": {"method": "bm25", "k": 4},
+      "T3": {"method": "ta", "k": 4},
+      "T4": {"method": "random", "k": 32},
+      "T5": {"method": "bm25", "k": 32},
+      "T6": {"method": "ta", "k": 32}
+    }
+  }
 }

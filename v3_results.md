@@ -183,8 +183,8 @@ Llama 在 Original、TA-BM25、32 筆下由 single 的 30.12 提高到 multi 的
 ## 附錄 B｜結果來源與重算範圍
 
 - 使用 Downloads 中的 v3_dev_a0_a2 至 v3_dev_f1_f4、各模型 v3_dev_g0_g4、Qwen3-14B 的 H 與 R 組 JSONL、queue_results.jsonl 和三份 tuning JSONL。Gemma 採完整雙卡檔，排除單筆試跑。舊版 [note.md](note.md) 使用不同切分，未併入主表。
-- 個別調整依 [tuning 說明](v3_model_tuning/README.md) 沿用各模型 G3、G4 及 Qwen3-14B H1–H4。original_single_mix_32 的 26611、58249 取相同模型 G3。各條件補齊後均為 100 個不同 ID。
-- [S 組程式](v3_queue/v3_queue/run_queue.py) 定義多種子取樣和先前結果的對應。[G 組雙卡程式](v3_dev_g0_g4_dual/run_v3_g_dual.py) 定義原始提示與檢索流程。Markdown 僅彙整結果，未內嵌回傳資料或評分程式。
+- 個別調整依 [tuning 說明](archive/experiments/v3_model_tuning/README.md) 沿用各模型 G3、G4 及 Qwen3-14B H1–H4。original_single_mix_32 的 26611、58249 取相同模型 G3。各條件補齊後均為 100 個不同 ID。
+- [S 組程式](archive/experiments/v3_queue/run_queue.py) 定義多種子取樣和先前結果的對應。[G 組雙卡程式](archive/experiments/v3_dev_g0_g4_dual/run_v3_g_dual.py) 定義原始提示與檢索流程。Markdown 僅彙整結果，未內嵌回傳資料或評分程式。
 
 ## 8. T 組正式結果｜Independent Test V2
 

@@ -4,31 +4,22 @@ Usage: python src/score.py [--part all|test|dev|data] [--workers 3]
 Requires numpy only. Reads data/ and results/v3/, prints to stdout, writes nothing.
 """
 import argparse
-import ast
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
-import json
-from pathlib import Path
-import re
 import statistics
 import sys
 import unicodedata
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-RESULTS = ROOT / "results/v3"
+from common import RESULTS, ROOT, read_json, read_jsonl
+
 MODELS = ["Qwen3-4B", "Qwen3-8B", "Qwen3-14B", "Qwen2.5-7B-Instruct",
           "gemma-3-12b-it", "Llama-3.1-8B-Instruct"]
 SEEDS = (13, 21, 42, 87, 123)
 BOOTSTRAP_SEED, RESAMPLES = 42, 10_000
 # chrF++ orders: character 1-6 plus "word" 1-2, where every character is a word.
 ORDERS = (1, 2, 3, 4, 5, 6, 1, 2)
-
-
-def read_jsonl(path):
-    with path.open(encoding="utf-8") as source:
-        return [json.loads(line) for line in source]
 
 
 def normalize(text):
@@ -93,13 +84,6 @@ def by_arm(path):
     return grouped
 
 
-def lexicons():
-    """The fixed diagnostic word lists are documented in v3_results.md, Section 10."""
-    text = (ROOT / "v3_results.md").read_text(encoding="utf-8")
-    return tuple(re.search(title + r"\n\n(.+)\n", text).group(1).split()
-                 for title in ("台語特徵詞", "華語觀察詞"))
-
-
 def score_test_model(model):
     test = read_jsonl(ROOT / "data/independent_v2/test.jsonl")
     ids = [str(r["id"]) for r in test]
@@ -141,7 +125,9 @@ def score_test_model(model):
         pair = " / ".join(f"{chrf(stats[a][part].sum(0)):.2f}" for a in ("T5", "T6"))
         lines.append(f"similarity {name}: copy {copied:.2f}  T5 / T6 {pair}")
 
-    hokkien, mandarin = lexicons()
+    # Fixed diagnostic word lists, documented in v3_results.md, Section 10.
+    lexicon = read_json(ROOT / "configs/lexicon.json")
+    hokkien, mandarin = lexicon["hokkien"], lexicon["mandarin"]
     targets = [(i, w) for i in ids for w in hokkien if w in reference[i] and w not in source[i]]
     residue = [(i, w) for i in ids for w in mandarin if w in source[i] and w not in reference[i]]
     for arm in ("T5", "T6"):
@@ -176,18 +162,15 @@ def score_dev_file(path):
 
 
 def score_seeds():
-    """Merge queue output with earlier identical-prompt results, as the queue runner specifies."""
-    script = ROOT / "archive/experiments/v3_queue/v3_queue/run_queue.py"
-    tree = ast.parse(script.read_text(encoding="utf-8"))
-    prior = next(ast.literal_eval(n.value) for n in tree.body
-                 if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "PRIOR")
-    earlier = {name: {arm: hypotheses(rows) for arm, rows in by_arm(RESULTS / f"v3_dev_{name}.jsonl").items()}
-               for name in ("a0_a2", "d1_d3", "e1_e3", "f1_f4")}
+    """Merge group S with earlier results for identical prompts, listed in configs/seed_reuse.json."""
+    earlier = {name: {arm: hypotheses(rows) for arm, rows in by_arm(RESULTS / name).items()}
+               for name in ("v3_dev_a0_a2.jsonl", "v3_dev_d1_d3.jsonl", "v3_dev_e1_e3.jsonl", "v3_dev_f1_f4.jsonl")}
     outputs = {arm: hypotheses(rows) for arm, rows in by_arm(RESULTS / "queue_results.jsonl").items()}
-    outputs["S1_42"], outputs["S3_42"] = earlier["a0_a2"]["A1"], earlier["e1_e3"]["E3_shuffle"]
-    for (arm, i), (name, old) in prior.items():
-        if str(i) not in outputs[arm]:
-            outputs[arm][str(i)] = earlier[name][old][str(i)]
+    outputs["S1_42"], outputs["S3_42"] = earlier["v3_dev_a0_a2.jsonl"]["A1"], earlier["v3_dev_e1_e3.jsonl"]["E3_shuffle"]
+    for row in read_json(ROOT / "configs/seed_reuse.json"):
+        i = str(row["id"])
+        if i not in outputs[row["arm"]]:
+            outputs[row["arm"]][i] = earlier[row["file"]][row["source_arm"]][i]
     reference = {str(r["id"]): normalize(r["target_nan"])
                  for r in read_jsonl(ROOT / "data/reconstructed_v3/development.jsonl")}
     lines = ["\n## Multi-seed controls (Qwen3-8B)"]
@@ -211,7 +194,12 @@ def describe_data():
 
     lines = ["\n# Data and term weights"]
     for name in ("reconstructed_v3/example_pool", "reconstructed_v3/development", "independent_v2/test", "splits/test"):
-        rows = read_jsonl(ROOT / f"data/{name}.jsonl")
+        path = ROOT / f"data/{name}.jsonl"
+        if not path.exists():
+            # The early test split comes from iCorpus-100 and is not redistributed.
+            lines.append(f"{name}  skipped, file not available")
+            continue
+        rows = read_jsonl(path)
         n = [len(normalize(r["source_zh"])) for r in rows]
         ratio = statistics.mean(similarity(normalize(r["source_zh"]), normalize(r["target_nan"])) for r in rows)
         lines.append(f"{name}  n {len(n)}  mean {statistics.mean(n):.2f}  median {statistics.median(n)}  "

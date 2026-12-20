@@ -19,14 +19,27 @@
 
 六個模型的分數皆提高，四個 Qwen 模型的提升通過配對群組 bootstrap 與 Bonferroni 校正。低共享漢字分層也觀察到改善，詞表分析顯示台語特徵詞命中增加、華語詞形殘留減少。
 
-評分採自訂字元切分，尚未與 SacreBLEU 交叉驗證。Llama 有大量截斷，且本研究未進行人工盲評，結果主要反映自動指標。
+評分採自訂字元切分，尚未與 SacreBLEU 交叉驗證。Llama 有大量截斷，且本研究未進行人工盲評，結果主要反映自動指標。完整實驗見 [結果報告](v3_results.md)。
+
+## 專案結構
+
+```text
+configs/     實驗組別、詞表與多種子結果的對應
+src/         檢索、提示、推論與計分
+tests/       核對提示能否重現既有輸出
+scripts/     語料清理、切分與早期實驗
+data/        語料、範例池、開發集與測試集
+results/v3/  各組模型輸出
+archive/     各組實驗當時使用的原始腳本
+docs/        各組實驗與資料版本的說明
+```
 
 ## 重現報告數字
 
-以下指令從 `results/v3/` 的既有模型輸出重新計分，不需要 GPU，只需 Python 3 與 NumPy。結果顯示在終端機，不會寫入檔案。
+以下指令從 `results/v3/` 的既有模型輸出重新計分，不需要 GPU。結果顯示在終端機，不會寫入檔案。
 
 ```bash
-pip install numpy
+pip install -r requirements.txt
 python src/score.py
 ```
 
@@ -38,8 +51,25 @@ python src/score.py
 | `python src/score.py --part dev` | 開發集各組分數、範例數量、權重消融與多種子結果 |
 | `python src/score.py --part data` | 句長統計、詞項權重實例與檢索重疊 |
 
-Bootstrap 固定使用種子 42，重抽 10,000 次。報告附錄 B 的先導實驗未保留原始輸出，無法由此腳本重現。信賴區間與 p 值和 `v3_results.md` 有微小差異，來自群組排列順序，顯著性結論相同。
+Bootstrap 固定使用種子 42，重抽 10,000 次。早期先導實驗未保留完整原始輸出，無法由此腳本重現。信賴區間與 p 值和 `v3_results.md` 有微小差異，來自群組排列順序，顯著性結論相同。
 
-完整實驗見 [結果報告](v3_results.md)，執行方式見 [整合說明](docs/restructure.md)。資料位於 `data/`，回傳結果位於 `results/v3/`。
+## 執行推論
 
-語料主要來自薛丞宏製作的 iCorpus 漢字臺羅版，採 CC BY 4.0，詳見 [來源說明](data/raw/icorpus_ka1_han3-ji7-master/README.md)。`kautian.ods` 與 `test.parquet` 的再散布授權仍待確認。
+推論需要支援 BF16 的 CUDA GPU，使用一張或兩張。模型權重請自行下載到 `models/`。
+
+```bash
+pip install -r requirements-inference.txt
+python src/run.py --experiment T --dry-run
+CUDA_VISIBLE_DEVICES=0,1 python src/run.py --experiment T --model models/Qwen3-14B --smoke
+CUDA_VISIBLE_DEVICES=0,1 python src/run.py --experiment T --model models/Qwen3-14B
+```
+
+`--dry-run` 只建立提示，`--smoke` 只跑第一句。輸出存於 `results/runs/`，中斷後以相同指令續跑。各組設定見 `configs/experiments.json`，說明見 [實驗與目錄索引](docs/repository_layout.md)。
+
+`python tests/test_reproduce_prompts.py` 會重建提示，並與 `results/v3/` 逐筆比對訊息、範例順序及檢索分數。
+
+## 資料來源
+
+語料主要來自薛丞宏製作的 iCorpus 漢字臺羅版，採 CC BY 4.0，詳見 [來源說明](data/raw/icorpus_ka1_han3-ji7-master/README.md)。
+
+教育部臺灣台語常用詞辭典的 `kautian.ods` 與 iCorpus-100 的 `test.parquet` 尚未確認再散布授權，因此未收錄這兩份檔案及其衍生資料。兩者只用於早期實驗和防洩漏檢查，不影響上述計分與推論。取得方式見 [實驗與目錄索引](docs/repository_layout.md)。

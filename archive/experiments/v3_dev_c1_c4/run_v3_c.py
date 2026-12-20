@@ -243,14 +243,15 @@ def make_jobs(rows, pool, vectors):
 hashes={'development_inputs.jsonl': '67bd52a04169d40a60bbe0599675d147b6ef937069829f85b33834880fcea346', 'example_pool.jsonl': 'd4fcb041fbe07648560880f0afda7dce2ace39537ee02628f7b0b38858950e38'}
 
 base = Path(__file__).resolve().parent
+data = Path(__file__).resolve().parents[3] / "data/reconstructed_v3"
 parser = argparse.ArgumentParser()
-parser.add_argument('--model',default='../models/Qwen3-8B')
+parser.add_argument('--model',default='../../../models/Qwen3-8B')
 parser.add_argument('--encoder', default=CONFIG['encoder'])
 parser.add_argument('--dry-run',action='store_true')
 parser.add_argument('--smoke',action='store_true')
 args = parser.parse_args()
-inputs,examples = [base/name for name in hashes]
-assert all(hashlib.sha256((base/name).read_bytes()).hexdigest()==h for name,h in hashes.items())
+inputs,examples = [data/name for name in hashes]
+assert all(hashlib.sha256((data/name).read_bytes()).hexdigest()==h for name,h in hashes.items())
 rows = read_jsonl(inputs)
 pool = sorted(read_jsonl(examples),key=lambda r:r['id'])
 assert len(by_id(rows))==100 and len(by_id(pool))==1000

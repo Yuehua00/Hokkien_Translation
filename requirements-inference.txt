@@ -1,0 +1,8 @@
+# GPU inference (src/run.py, archived group C and tuning runners). Versions are not pinned.
+# Stored results record the torch and transformers versions they used.
+-r requirements.txt
+torch
+transformers
+accelerate
+safetensors
+sentencepiece

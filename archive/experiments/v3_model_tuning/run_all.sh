@@ -11,10 +11,7 @@ if [[ $# -gt 1 || ( $# -eq 1 && "$1" != --smoke ) ]]; then
 fi
 status=0
 for name in Qwen3-14B gemma-3-12b-it Llama-3.1-8B-Instruct; do
-    path="../models/$name"
-    if [[ ! -f "$path/config.json" ]]; then
-        path="../models/models/$name"
-    fi
+    path="../../../models/$name"
     if [[ ! -f "$path/config.json" ]]; then
         echo "Missing $name" >&2
         status=1

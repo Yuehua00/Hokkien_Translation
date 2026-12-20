@@ -178,6 +178,7 @@ def few_shot_prompt(source, examples):
 hashes={'development_inputs.jsonl': '67bd52a04169d40a60bbe0599675d147b6ef937069829f85b33834880fcea346', 'example_pool.jsonl': 'd4fcb041fbe07648560880f0afda7dce2ace39537ee02628f7b0b38858950e38'}
 
 BASE = Path(__file__).resolve().parent
+DATA = Path(__file__).resolve().parents[3] / "data/reconstructed_v3"
 SEED = 42
 
 
@@ -295,10 +296,10 @@ def main():
     parser.add_argument("--smoke", action="store_true")
     args = parser.parse_args()
     for name, expected in hashes.items():
-        if hashlib.sha256((BASE/name).read_bytes()).hexdigest() != expected:
+        if hashlib.sha256((DATA/name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Input hash mismatch: {name}")
-    rows = read_jsonl(BASE/"development_inputs.jsonl")
-    pool = sorted(read_jsonl(BASE/"example_pool.jsonl"), key=lambda r: r["id"])
+    rows = read_jsonl(DATA/"development_inputs.jsonl")
+    pool = sorted(read_jsonl(DATA/"example_pool.jsonl"), key=lambda r: r["id"])
     if len(by_id(rows)) != 100 or len(by_id(pool)) != 1000 or by_id(rows).keys() & by_id(pool).keys():
         raise ValueError("Invalid split")
     if any(set(row) != {"id","source_zh"} for row in rows):
